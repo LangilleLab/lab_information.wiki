@@ -1,1 +1,1 @@
-This wiki is organized into pages on the side-bar.
+This wiki is organized into pages on the side-bar. Most of the information in this wiki will only be relevant to members of the Langille lab or other users of our server Vulcan.
