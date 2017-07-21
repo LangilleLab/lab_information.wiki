@@ -11,3 +11,10 @@ _libdrm-amdgpu1 libdrm-intel1 libdrm-nouveau2 libdrm-radeon1 libgl1-mesa-dri lib
 
 Note that this fixed an issue when scikit-bio was being imported:  
 _ImportError: libGL.so.1: cannot open shared object file: No such file or directory_
+
+
+### pip
+
+`
+apt install python-pip
+`
