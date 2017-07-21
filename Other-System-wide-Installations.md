@@ -1,1 +1,13 @@
 This page describes the steps taken to install other system-wide tools and packages. This page will likely need to be split up and will be updated often over time.
+
+### libgl1-mesa-glx  
+
+`
+sudo apt-get install libgl1-mesa-glx
+`
+
+This also installed many other missing libraries that were dependencies:  
+_libdrm-amdgpu1 libdrm-intel1 libdrm-nouveau2 libdrm-radeon1 libgl1-mesa-dri libgl1-mesa-glx libglapi-mesa libllvm3.8 libpciaccess0 libtxc-dxtn-s2tc0 libx11-xcb1 libxcb-dri2-0 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-sync1 libxdamage1 libxfixes3 libxshmfence1 libxxf86vm1_
+
+Note that this fixed an issue when scikit-bio was being imported:  
+_ImportError: libGL.so.1: cannot open shared object file: No such file or directory_
