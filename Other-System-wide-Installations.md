@@ -1,5 +1,12 @@
 ## This page describes the steps taken to install other system-wide tools and packages. This page will likely need to be split up and will be updated often over time.
 
+
+### git (v2.7.4)
+
+`
+sudo apt-get install git
+`
+
 ### libgl1-mesa-glx  
 
 `
@@ -16,11 +23,17 @@ _ImportError: libGL.so.1: cannot open shared object file: No such file or direct
 ### pip (v.9.0.1)
 
 `
-apt install python-pip
+sudo apt install python-pip
 `
 
 Then ran below command to get latest version.  
 
 `
 pip install --upgrade pip
+`
+
+### tmux (v2.1)
+
+`
+sudo apt-get install tmux
 `
