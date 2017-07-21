@@ -19,7 +19,8 @@ _ImportError: libGL.so.1: cannot open shared object file: No such file or direct
 apt install python-pip
 `
 
-Then ran below command to get latest version.
+Then ran below command to get latest version.  
+
 `
 pip install --upgrade pip
 `
