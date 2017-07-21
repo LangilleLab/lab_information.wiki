@@ -1,0 +1,5 @@
+### Vulcan Configuration
+* [Microbiome Helper Tools Install](https://github.com/LangilleLab/lab_information/wiki/Microbiome-Helper-Tools-Install)  
+* [Other System-wide Installations](https://github.com/LangilleLab/lab_information/wiki/Other-System-wide-Installations)
+* [User Configuration](https://github.com/LangilleLab/lab_information/wiki/User-Configuration)
+* [Setting up a Miniconda Environment](https://github.com/LangilleLab/lab_information/wiki/Setup-Miniconda-Environment)
