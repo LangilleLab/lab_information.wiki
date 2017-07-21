@@ -13,8 +13,13 @@ Note that this fixed an issue when scikit-bio was being imported:
 _ImportError: libGL.so.1: cannot open shared object file: No such file or directory_
 
 
-### pip
+### pip (v.9.0.1)
 
 `
 apt install python-pip
+`
+
+Then ran below command to get latest version.
+`
+pip install --upgrade pip
 `
