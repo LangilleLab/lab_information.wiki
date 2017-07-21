@@ -83,6 +83,12 @@ sudo add-apt-repository 'deb [arch=amd64,i386] https://cran.rstudio.com/bin/linu
 sudo apt-get update
 ```
 
+I was missing the add-apt-repository command and had to install _software-properties-common_ to fix this problem:
+
+`
+sudo apt-get install software-properties-common
+`
+
 ### Install R with apt-get.
 
 `
