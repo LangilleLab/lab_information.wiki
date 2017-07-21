@@ -62,12 +62,40 @@ pip install
 ```
 
 ### Other PICRUSt dependencies automatically installed:
-* cogent (v1.5.3)
 * biom-format (v2.1.6)
 * click (v6.7)
+* cogent (v1.5.3)
 * future (v0.16.0)
 * scipy (v0.19.1)
 * pandas (v.0.19.2)
 * pyqi (v0.3.2)
 * pytz (v2017)
 * python_dateutil (v2.6.1)
+
+## R (v3.4.1)
+There are good instructions here for how to install R on ubuntu 16.04: https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2
+
+### Add external repository maintained by R community:
+
+```
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E298A3A825C0D65DFD57CBB651716619E084DAB9
+sudo add-apt-repository 'deb [arch=amd64,i386] https://cran.rstudio.com/bin/linux/ubuntu xenial/'
+sudo apt-get update
+```
+
+### Install R with apt-get.
+
+`
+sudo apt-get install r-base
+`
+
+R packages can be installed within an R environment by starting the program with _sudo -i R_ so that they will be installed globally.
+
+### Install ape (v4.1) in R
+
+Start R environment as root and install.
+
+```
+sudo -i R
+install.package("ape") # In R environment
+```
