@@ -1,0 +1,1 @@
+This page contains a quick example workflow for how to install miniconda in your /home/$USER directory and how to install the python packages required for running QIIME1 in a new environment.
