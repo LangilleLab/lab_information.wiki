@@ -105,3 +105,63 @@ Start R environment as root and install.
 sudo -i R
 install.package("ape") # In R environment
 ```
+
+## MetaPhlAn2
+
+Download, extract and link
+  [MetaPhlAn2](https://bitbucket.org/biobakery/metaphlan2/downloads/?tab=tags):
+
+```
+curl -o /tmp/metaphlan2.zip \
+  https://bitbucket.org/biobakery/metaphlan2/get/2.6.0.zip
+sudo unzip /tmp/metaphlan2.zip -d /usr/local/prg/
+sudo mv /usr/local/prg/biobakery-metaphlan2-c43e40a443ed/ \
+  /usr/local/prg/metaphlan2-2.6.0
+sudo ln -s \
+  /usr/local/prg/metaphlan2-2.6.0/{metaphlan2,strainphlan}.py /usr/local/bin/
+rm /tmp/metaphlan2.zip
+```
+
+Install dependencies:
+
+```
+sudo /usr/bin/pip install numpy biom-format
+```
+
+## HUMAnN2, DIAMOND and Bowtie 2
+
+[HUMAnN2](http://huttenhower.sph.harvard.edu/humann2), by default, also
+installs compatible versions of both
+[DIAMOND](http://ab.inf.uni-tuebingen.de/software/diamond/) and
+[Bowtie 2](http://bowtie-bio.sourceforge.net/bowtie2/manual.shtml).
+
+```
+sudo /usr/bin/pip install humann2
+```
+
+Download and configure the default databases:
+
+```
+sudo mkdir /scratch/db/humann2
+sudo humann2_databases --download utility_mapping full /scratch/db/humann2
+sudo humann2_databases --download uniref uniref90_diamond /scratch/db/humann2
+sudo humann2_databases --download chocophlan full /scratch/db/humann2
+```
+
+## SRA Toolkit
+
+We'll selectively install a couple of
+[SRA Toolkit](http://ncbi.github.io/sra-tools/) commands (the rest will be
+accessible from the `/usr/local/prg/sratoolkit.2.8.2-1-ubuntu64/bin/`, or
+similar, directory):
+
+```
+curl -o /tmp/sratoolkit.tar.gz \
+  -L http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2-1/sratoolkit.2.8.2-1-ubuntu64.tar.gz
+sudo tar -xzf /tmp/sratoolkit.tar.gz -C /usr/local/prg/
+sudo ln -s \
+  /usr/local/prg/sratoolkit.2.8.2-1-ubuntu64/bin/{fastq-dump,prefetch} \
+  /usr/local/bin/
+rm /tmp/sratoolkit.tar.gz
+```
+
