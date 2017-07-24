@@ -1,5 +1,12 @@
 ## This page describes the steps taken to install other system-wide tools and packages. This page will likely need to be split up and will be updated often over time.
 
+### Basic Unix Packages
+
+* `sudo apt install ncdu`
+
+### Programming
+
+### Bioinformatic Packages
 
 ### git (v2.7.4)
 
