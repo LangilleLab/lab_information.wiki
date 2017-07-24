@@ -1,13 +1,11 @@
 ## This page describes the steps taken to install other system-wide tools and packages. This page will likely need to be split up and will be updated often over time.
 
-### Basic Unix Packages
+## Basic Unix Packages
 
 * `sudo apt install ncdu`
 * `sudo apt-get install tmux`
 
-### Programming
-
-
+## Programming
 
 ### git (v2.7.4)
 
@@ -40,4 +38,4 @@ Then ran below command to get latest version.
 pip install --upgrade pip
 `
 
-### Bioinformatic Packages
+## Bioinformatic Packages
