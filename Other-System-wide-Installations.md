@@ -5,6 +5,10 @@
 * `sudo apt install ncdu`
 * `sudo apt-get install tmux`
 * `sudo apt install emacs24-nox`
+* Parallel (20170722)
+    * wget http://mirror.frgl.pw/gnu/parallel/parallel-latest.tar.bz2
+    * tar xvjf parallel-latest.tar.bz2
+    * ./configure || make || sudo make install
 
 ## Programming
 
