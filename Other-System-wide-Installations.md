@@ -3,10 +3,11 @@
 ### Basic Unix Packages
 
 * `sudo apt install ncdu`
+* `sudo apt-get install tmux`
 
 ### Programming
 
-### Bioinformatic Packages
+
 
 ### git (v2.7.4)
 
@@ -39,8 +40,4 @@ Then ran below command to get latest version.
 pip install --upgrade pip
 `
 
-### tmux (v2.1)
-
-`
-sudo apt-get install tmux
-`
+### Bioinformatic Packages
