@@ -4,6 +4,7 @@
 
 * `sudo apt install ncdu`
 * `sudo apt-get install tmux`
+* `sudo apt install emacs24-nox`
 
 ## Programming
 
