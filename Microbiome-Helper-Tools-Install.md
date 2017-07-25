@@ -176,3 +176,8 @@ sudo unzip /tmp/trimmomatic.zip -d /usr/local/prg/
 rm /tmp/trimmomatic.zip
 ```
 
+## FASTX-Toolkit
+
+```
+sudo apt-get install fastx-toolkit
+```
