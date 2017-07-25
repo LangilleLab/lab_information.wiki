@@ -6,7 +6,7 @@ This could be a useful resource to link to for users installing the microbiome h
 
 ## Microbiome Helper scripts
   
-Cloned GitHub repository (I used _sudo_ since this run in /usr/local/prg) and entered directory.
+Cloned GitHub repository (I used _sudo_ since this was run in /usr/local/prg) and entered directory.
 
 ```
 sudo git clone https://github.com/LangilleLab/microbiome_helper.git
