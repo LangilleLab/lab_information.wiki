@@ -165,3 +165,14 @@ sudo ln -s \
 rm /tmp/sratoolkit.tar.gz
 ```
 
+## Trimmomatic
+
+Note that Trimmomatic depends on Java, which can be installed with `sudo apt-get install default-jre` on Ubuntu 16.04.
+
+```
+curl -o /tmp/trimmomatic.zip \
+  -L http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/Trimmomatic-0.36.zip
+sudo unzip /tmp/trimmomatic.zip -d /usr/local/prg/
+rm /tmp/trimmomatic.zip
+```
+
