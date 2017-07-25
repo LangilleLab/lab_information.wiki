@@ -4,6 +4,23 @@ Note that the versions aren't necessarily the most recent, but were when these c
 
 This could be a useful resource to link to for users installing the microbiome helper tools themselves.
 
+## Microbiome Helper scripts
+  
+Cloned GitHub repository (I used _sudo_ since this run in /usr/local/prg) and entered directory.
+
+```
+sudo git clone https://github.com/LangilleLab/microbiome_helper.git
+cd microbiome_helper
+```
+
+Made symbolic links of all scripts (files ending in .py, .pl, and .R) to _/usr/local/bin_.
+
+```
+for script in *.py; do sudo ln -s $PWD/$script /usr/local/bin/$script; done
+for script in *.pl; do sudo ln -s $PWD/$script /usr/local/bin/$script; done
+for script in *.R; do sudo ln -s $PWD/$script /usr/local/bin/$script; done
+```
+
 ## PICRUSt (v1.1.1)
 
 First installed required python packages with _pip_:
