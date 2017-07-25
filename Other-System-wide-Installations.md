@@ -5,6 +5,7 @@
 * `sudo apt install ncdu`
 * `sudo apt-get install tmux`
 * `sudo apt install emacs24-nox`
+* `sudo apt-get install default-jre`
 * Parallel (20170722)
     * `wget http://mirror.frgl.pw/gnu/parallel/parallel-latest.tar.bz2`
     * `tar xvjf parallel-latest.tar.bz2`
