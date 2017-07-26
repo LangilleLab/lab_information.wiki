@@ -8,5 +8,6 @@
 * [User Configuration](https://github.com/LangilleLab/lab_information/wiki/User-Configuration)
 * [Setting up a Miniconda Environment](https://github.com/LangilleLab/lab_information/wiki/Setup-Miniconda-Environment)
 
-
+### Other
+* [Submitting Data to ENA](https://github.com/LangilleLab/lab_information/wiki/Submitting-data-to-the-European-Nucleotide-Archive-(ENA))
 
