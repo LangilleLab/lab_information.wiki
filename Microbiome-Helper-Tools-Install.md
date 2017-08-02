@@ -163,7 +163,7 @@ installs compatible versions of both
 sudo /usr/bin/pip install humann2
 ```
 
-Download and configure the default databases:
+Download and configure the default HUMAnN2 databases:
 
 ```
 sudo mkdir /scratch/db/humann2
@@ -171,6 +171,8 @@ sudo humann2_databases --download utility_mapping full /scratch/db/humann2
 sudo humann2_databases --download uniref uniref90_diamond /scratch/db/humann2
 sudo humann2_databases --download chocophlan full /scratch/db/humann2
 ```
+
+You may wish to download Bowtie 2 databases to use with contaminant filters, like Phi X. Store them in `/scratch/db/bowtie/` and symlink them to `/home/shared/bowtiedb/` (to work with the [metagenomics](https://github.com/LangilleLab/microbiome_helper/wiki/Metagenomics-Tutorial-(Humann2)) protocol).
 
 ## SRA Toolkit
 
