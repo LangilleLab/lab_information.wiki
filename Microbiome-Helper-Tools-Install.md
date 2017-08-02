@@ -21,6 +21,13 @@ for script in *.pl; do sudo ln -s $PWD/$script /usr/local/bin/$script; done
 for script in *.R; do sudo ln -s $PWD/$script /usr/local/bin/$script; done
 ```
 
+Installed Perl dependencies:
+
+```
+cpan App::cpanminus  # Use sudo option to install globally
+sudo cpanm Parallel::ForkManager
+```
+
 ## PICRUSt (v1.1.1)
 
 First installed required python packages with _pip_:
@@ -198,3 +205,5 @@ rm /tmp/trimmomatic.zip
 ```
 sudo apt-get install fastx-toolkit
 ```
+
+## Microbiome Helper Scripts
