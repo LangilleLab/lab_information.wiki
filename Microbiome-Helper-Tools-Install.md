@@ -211,7 +211,8 @@ sudo apt-get install fastx-toolkit
 ## FastQC
 
 ```
-curl -o /tmp/fastqc.zip -L http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.11.5.zip
+curl -o /tmp/fastqc.zip \
+    -L http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.11.5.zip
 sudo unzip /tmp/fastqc.zip -d /usr/local/prg/
 sudo chmod 755 /usr/local/prg/FastQC/fastqc
 sudo ln -s /usr/local/prg/FastQC/fastqc /usr/local/bin/
