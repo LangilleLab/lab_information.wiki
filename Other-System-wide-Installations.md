@@ -13,6 +13,12 @@
 
 ## Programming
 
+## datamash (v1.0.7)
+
+`
+sudo apt-get install datamash
+`
+
 ### git (v2.7.4)
 
 `
@@ -43,5 +49,6 @@ Then ran below command to get latest version.
 `
 pip install --upgrade pip
 `
+
 
 ## Bioinformatic Packages
