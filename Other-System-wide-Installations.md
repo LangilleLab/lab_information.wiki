@@ -13,7 +13,7 @@
 
 ## Programming
 
-## datamash (v1.0.7)
+### datamash (v1.0.7)
 
 `
 sudo apt-get install datamash
