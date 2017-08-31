@@ -50,5 +50,13 @@ Then ran below command to get latest version.
 pip install --upgrade pip
 `
 
+### Rstudio server
+
+
+```
+sudo apt-get install gdebi-core
+wget https://download2.rstudio.org/rstudio-server-1.0.153-amd64.deb
+sudo gdebi rstudio-server-1.0.153-amd64.deb
+```
 
 ## Bioinformatic Packages
