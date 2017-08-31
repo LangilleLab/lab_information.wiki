@@ -1,4 +1,4 @@
-[tmux](https://github.com/tmux/tmux/wiki) is a handy tool for keeping track of independently running terminal instances. The most basic reason why you would want to use this is if you want to logout while a long-running program is still running. There are many in-depth tutorials on how to use this tool online. This page is meant to be a quick reference page for the most basic commands.
+[tmux](https://github.com/tmux/tmux/wiki) is a handy tool for keeping track of independently running terminal instances. The most basic reason why you would want to use this is if you want to logout while a long-running program is still running. You can _detach_ from a session and then _reattach_ later without disrupting running jobs. There are many in-depth tutorials on how to use this tool online. This page is meant to be a quick reference page for the most basic commands.
 
 ### List tmux sessions
 ```
