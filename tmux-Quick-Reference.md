@@ -1,0 +1,30 @@
+[tmux](https://github.com/tmux/tmux/wiki) is a handy tool for keeping track of independently running terminal instances. The most basic reason why you would want to use this is if you want to logout while a long-running program is still running. There are many in-depth tutorials on how to use this tool online. This page is meant to be a quick reference page for the most basic commands.
+
+### List tmux sessions
+```
+tmux ls
+```
+
+### Create new session
+```
+tmux new -s NAME
+```
+
+### Detach from current session
+
+```
+tmux detach
+```
+_or_ hit CTRL-b and then d (this can be run to detach from a session even if there is a command running in the foreground).
+
+### Attach to an existing session
+```
+tmux a -t NAME
+```
+
+### Kill session
+```
+tmux kill-session -t NAME
+```
+
+_or_ if you are still attached to the session type ```exit```.
