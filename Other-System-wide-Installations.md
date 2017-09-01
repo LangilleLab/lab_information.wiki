@@ -60,3 +60,8 @@ sudo gdebi rstudio-server-1.0.153-amd64.deb
 ```
 
 ## Bioinformatic Packages
+
+### seqtk
+```
+sudo apt install seqtk
+```
