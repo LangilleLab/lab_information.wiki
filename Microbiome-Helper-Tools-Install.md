@@ -174,23 +174,6 @@ sudo humann2_databases --download chocophlan full /scratch/db/humann2
 
 You may wish to download Bowtie 2 databases to use with contaminant filters, like Phi X. Store them in `/scratch/db/bowtie/` and symlink them to `/home/shared/bowtiedb/` (to work with the [metagenomics](https://github.com/LangilleLab/microbiome_helper/wiki/Metagenomic-standard-operating-procedure) protocol).
 
-## SRA Toolkit
-
-We'll selectively install a couple of
-[SRA Toolkit](http://ncbi.github.io/sra-tools/) commands (the rest will be
-accessible from the `/usr/local/prg/sratoolkit.2.8.2-1-ubuntu64/bin/`, or
-similar, directory):
-
-```
-curl -o /tmp/sratoolkit.tar.gz \
-  -L http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2-1/sratoolkit.2.8.2-1-ubuntu64.tar.gz
-sudo tar -xzf /tmp/sratoolkit.tar.gz -C /usr/local/prg/
-sudo ln -s \
-  /usr/local/prg/sratoolkit.2.8.2-1-ubuntu64/bin/{fastq-dump,prefetch} \
-  /usr/local/bin/
-rm /tmp/sratoolkit.tar.gz
-```
-
 ## Trimmomatic
 
 Note that Trimmomatic depends on Java, which can be installed with `sudo apt-get install default-jre` on Ubuntu 16.04.
