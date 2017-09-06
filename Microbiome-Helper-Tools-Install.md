@@ -26,6 +26,7 @@ Installed Perl dependencies:
 ```
 cpan App::cpanminus  # Use sudo option to install globally
 sudo cpanm Parallel::ForkManager
+sudo apt-get install perl-doc
 ```
 
 ## PICRUSt (v1.1.1)
