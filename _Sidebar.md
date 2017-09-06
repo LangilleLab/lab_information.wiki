@@ -2,11 +2,13 @@
 * [Getting Started in the Lab](https://github.com/LangilleLab/lab_information/wiki/Getting-Started)
 * [Lab Meeting Schedule](https://github.com/LangilleLab/lab_information/wiki/Lab-Meeting-Schedule)
 
+### Bioinformatics Tips 
+* [Setting up a Miniconda Environment](https://github.com/LangilleLab/lab_information/wiki/Setup-Miniconda-Environment)
+
 ### Vulcan Configuration
 * [Microbiome Helper Tools Install](https://github.com/LangilleLab/lab_information/wiki/Microbiome-Helper-Tools-Install)  
 * [Other System-wide Installations](https://github.com/LangilleLab/lab_information/wiki/Other-System-wide-Installations)
 * [User Configuration](https://github.com/LangilleLab/lab_information/wiki/User-Configuration)
-* [Setting up a Miniconda Environment](https://github.com/LangilleLab/lab_information/wiki/Setup-Miniconda-Environment)
 
 ### Other
 * [Submitting Data to ENA](https://github.com/LangilleLab/lab_information/wiki/Submitting-data-to-the-European-Nucleotide-Archive-(ENA))
