@@ -236,4 +236,4 @@ sudo gunzip BBMap_37.50.tar.gz
 sudo tar -xf BBMap_37.50.tar
 ```
 
-BBMAP files are now in the folder ``/usr/local/prg/bbmap```.
+BBMAP files are now in the folder ```/usr/local/prg/bbmap```.
