@@ -226,3 +226,14 @@ Went to https://sco.h-its.org/exelixis/web/software/pear/ and hit *new downloads
 cd pear/pear-0.9.10-linux-x86_64/bin/
 sudo ln -s /usr/local/prg/pear/pear-0.9.10-linux-x86_64/bin/pear /usr/local/bin/pear
 ```
+
+## BBMAP
+
+Downloaded BBMAP from https://sourceforge.net/projects/bbmap/. Uploaded to ```/usr/local/prg```.
+
+```
+sudo gunzip BBMap_37.50.tar.gz
+sudo tar -xf BBMap_37.50.tar
+```
+
+BBMAP files are now in the folder ``/usr/local/prg/bbmap```.
