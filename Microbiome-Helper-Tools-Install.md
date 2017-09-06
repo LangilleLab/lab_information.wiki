@@ -217,3 +217,12 @@ sudo unzip /tmp/fastqc.zip -d /usr/local/prg/
 sudo chmod 755 /usr/local/prg/FastQC/fastqc
 sudo ln -s /usr/local/prg/FastQC/fastqc /usr/local/bin/
 ```
+
+## PEAR
+
+Went to https://sco.h-its.org/exelixis/web/software/pear/ and hit *new downloads page*. Selected academic license and filled in required information. Uploaded to ```/usr/local/prg``` and put in folder ```pear``` with LICENSE.
+
+```
+cd pear/pear-0.9.10-linux-x86_64/bin/
+sudo ln -s /usr/local/prg/pear/pear-0.9.10-linux-x86_64/bin/pear /usr/local/bin/pear
+```
