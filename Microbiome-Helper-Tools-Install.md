@@ -248,3 +248,24 @@ sudo tar -xf vsearch-2.4.4-linux-x86_64.tar
 cd vsearch-2.4.4-linux-x86_64/bin
 sudo ln -s $PWD/vsearch /usr/local/bin/vsearch
 ```
+
+## SORTMERNA
+
+```
+cd /usr/local/prg
+sudo wget http://bioinfo.lifl.fr/RNA/sortmerna/code/sortmerna-2.1-linux-64-multithread.tar.gz
+sudo gunzip sortmerna-2.1-linux-64-multithread.tar.gz
+sudo tar -xf sortmerna-2.1-linux-64-multithread.tar
+cd sortmerna-2.1b
+sudo ln -s /usr/local/prg/sortmerna-2.1b/sortmerna /usr/local/bin/sortmerna
+sudo ln -s /usr/local/prg/sortmerna-2.1b/indexdb_rna /usr/local/bin/indexdb_rna
+```
+
+## SUMATRA
+```
+sudo wget https://git.metabarcoding.org/obitools/sumatra/uploads/251020bbbd6c6595cb9fce6077e29952/sumatra_v1.0.20.tar.gz
+sudo tar -zxvf sumatra_v1.0.20.tar.gz
+cd sumatra_v1.0.20
+sudo make
+sudo ln -s /usr/local/prg/sumatra_v1.0.20/sumatra /usr/local/bin/sumatra
+```
