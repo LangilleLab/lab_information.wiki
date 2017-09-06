@@ -237,3 +237,14 @@ sudo tar -xf BBMap_37.50.tar
 ```
 
 BBMAP files are now in the folder ```/usr/local/prg/bbmap```.
+
+## VSEARCH
+
+```
+cd /usr/local/prg
+sudo wget https://github.com/torognes/vsearch/releases/download/v2.4.4/vsearch-2.4.4-linux-x86_64.tar.gz
+sudo gunzip vsearch-2.4.4-linux-x86_64.tar.gz
+sudo tar -xf vsearch-2.4.4-linux-x86_64.tar
+cd vsearch-2.4.4-linux-x86_64/bin
+sudo ln -s $PWD/vsearch /usr/local/bin/vsearch
+```
