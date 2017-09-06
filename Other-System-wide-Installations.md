@@ -1,4 +1,4 @@
-## This page describes the steps taken to install other system-wide tools and packages. This page will likely need to be split up and will be updated often over time.
+**This page describes the steps taken to install other system-wide tools and packages. This page will likely need to be split up and will be updated often over time.**
 
 ## Basic Unix Packages
 
@@ -64,4 +64,21 @@ sudo gdebi rstudio-server-1.0.153-amd64.deb
 ### seqtk
 ```
 sudo apt install seqtk
+```
+
+## SRA Toolkit
+
+We'll selectively install a couple of
+[SRA Toolkit](http://ncbi.github.io/sra-tools/) commands (the rest will be
+accessible from the `/usr/local/prg/sratoolkit.2.8.2-1-ubuntu64/bin/`, or
+similar, directory):
+
+```
+curl -o /tmp/sratoolkit.tar.gz \
+  -L http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2-1/sratoolkit.2.8.2-1-ubuntu64.tar.gz
+sudo tar -xzf /tmp/sratoolkit.tar.gz -C /usr/local/prg/
+sudo ln -s \
+  /usr/local/prg/sratoolkit.2.8.2-1-ubuntu64/bin/{fastq-dump,prefetch} \
+  /usr/local/bin/
+rm /tmp/sratoolkit.tar.gz
 ```
