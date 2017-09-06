@@ -4,6 +4,8 @@
 
 ### Bioinformatics Tips 
 * [Setting up a Miniconda Environment](https://github.com/LangilleLab/lab_information/wiki/Setup-Miniconda-Environment)
+* [tmux Quick Reference](https://github.com/LangilleLab/lab_information/wiki/tmux-Quick-Reference)
+* [Customizing Matplotlib](https://github.com/LangilleLab/lab_information/wiki/Customizing-Matplotlib)
 
 ### Vulcan Configuration
 * [Microbiome Helper Tools Install](https://github.com/LangilleLab/lab_information/wiki/Microbiome-Helper-Tools-Install)  
@@ -13,4 +15,3 @@
 ### Other
 * [Submitting Data to ENA](https://github.com/LangilleLab/lab_information/wiki/Submitting-data-to-the-European-Nucleotide-Archive-(ENA))
 * [Odd Recurring Bugs](https://github.com/LangilleLab/lab_information/wiki/Odd-recurring-bugs)
-* [tmux Quick Reference](https://github.com/LangilleLab/lab_information/wiki/tmux-Quick-Reference)
