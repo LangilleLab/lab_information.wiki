@@ -66,7 +66,7 @@ sudo gdebi rstudio-server-1.0.153-amd64.deb
 sudo apt install seqtk
 ```
 
-## SRA Toolkit
+### SRA Toolkit
 
 We'll selectively install a couple of
 [SRA Toolkit](http://ncbi.github.io/sra-tools/) commands (the rest will be
