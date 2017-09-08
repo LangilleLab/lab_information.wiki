@@ -61,6 +61,17 @@ sudo gdebi rstudio-server-1.0.153-amd64.deb
 
 ## Bioinformatic Packages
 
+## RAxML
+
+```
+sudo wget https://github.com/stamatak/standard-RAxML/archive/v8.2.11.zip
+unzip v8.2.11.zip
+cd standard-RAxML-8.2.11
+sudo make -f Makefile.SSE3.PTHREADS.gcc
+sudo rm *.o
+sudo ln -s /usr/local/prg/standard-RAxML-8.2.11/raxmlHPC-PTHREADS-SSE3 /usr/local/bin/raxmlHPC-PTHREADS-SSE3
+```
+
 ### seqtk
 ```
 sudo apt install seqtk
