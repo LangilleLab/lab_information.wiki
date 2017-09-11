@@ -28,3 +28,17 @@ tmux kill-session -t NAME
 ```
 
 _or_ if you are still attached to the session type ```exit```.
+
+### Fixing outbound SSH with forwarded agent
+
+If you use tmux and SSH agent forwarding, you may find that reattaching to a tmux session after logging out of the server breaks your SSH connections within the session. To fix this, you can run the following (from within the misbehaving tmux session):
+
+```
+eval $(tmux showenv -s SSH_AUTH_SOCK)
+```
+
+or, to keep the fix close at hand create an alias in `~/.bash_aliases`:
+
+```
+alias fixssh='eval $(tmux showenv -s SSH_AUTH_SOCK)'
+```
