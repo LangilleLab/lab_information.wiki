@@ -6,6 +6,7 @@
 * [Setting up a Miniconda Environment](https://github.com/LangilleLab/lab_information/wiki/Setup-Miniconda-Environment)
 * [tmux Quick Reference](https://github.com/LangilleLab/lab_information/wiki/tmux-Quick-Reference)
 * [Customizing Matplotlib](https://github.com/LangilleLab/lab_information/wiki/Customizing-Matplotlib)
+* [SSH Tunneling to use RStudio Server](https://github.com/LangilleLab/lab_information/wiki/RStudio-Server-SSH-Tunneling)
 
 ### Vulcan Configuration
 * [Microbiome Helper Tools Install](https://github.com/LangilleLab/lab_information/wiki/Microbiome-Helper-Tools-Install)  
