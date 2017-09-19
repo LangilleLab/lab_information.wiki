@@ -7,6 +7,7 @@
 * `sudo apt install emacs24-nox`
 * `sudo apt-get install default-jre`
 * `sudo apt-get install libcurl4-gnutls-dev`
+* `sudo apt-get install pigz`
 * Parallel (20170722)
     * `wget http://mirror.frgl.pw/gnu/parallel/parallel-latest.tar.bz2`
     * `tar xvjf parallel-latest.tar.bz2`
