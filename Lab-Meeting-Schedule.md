@@ -5,7 +5,8 @@ Lab meetings will be in Tupper G-36 every second Friday from 11-1 unless specifi
 * Sept 15th - Gavin
 * Sept 29th - Casey
 * Oct 13th - Morgan
-* Oct 27th - Karl
-* Nov 10th - Akhilesh
-* Nov 24th - André
-* Dec 8th - Molly
+* Oct 27th - Jacob & Casey
+* Nov 7th - Karl (Note day changed to Tuesday)
+* Nov 24th - Akhilesh
+* Dec 8th - André
+* Jan 5th - Molly
