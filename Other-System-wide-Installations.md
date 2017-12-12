@@ -14,6 +14,7 @@
     * `./configure && make && sudo make install`
 * `sudo apt-get install libxml2 libxml2-dev`
 * `sudo apt install mercurial`
+* `sudo apt-get install autotools-dev libtool flex bison cmake`
 
 ## Programming
 
