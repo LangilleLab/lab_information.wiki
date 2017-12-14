@@ -15,6 +15,8 @@
 * `sudo apt-get install libxml2 libxml2-dev`
 * `sudo apt install mercurial`
 * `sudo apt-get install autotools-dev libtool flex bison cmake`
+* `sudo apt-get install libboost-all-dev`
+* `sudo apt-get install libgsl2 gsl-bin`
 
 ## Programming
 
