@@ -1,12 +1,14 @@
-## Fall 2017
+## Winter 2018
 
-Lab meetings will be in Tupper G-36 every second Friday from 11-1 unless specified otherwise.
+Lab meetings will be every second Thursday from 11-1 unless specified otherwise.
 
-* Sept 15th - Gavin
-* Sept 29th - Casey
-* Oct 13th - Morgan
-* Oct 27th - Jacob & Casey
-* Nov 7th - Karl (Note day changed to Tuesday at 10:30am in G-36)
-* Nov 24th - Akhilesh
-* Dec 8th - André
-* Jan 5th - Molly
+* Jan. 11th - André
+* Jan. 25th - Jacob
+* Feb. 8th - Molly
+* Feb. 22nd - Emily
+* Mar. 8th - _No lab meeting_
+* Mar. 22nd - Gavin
+* Apr. 5th - Casey
+* Apr. 19th - Morgan
+* May 3rd - Karl
+* May 17th - Akhilesh
