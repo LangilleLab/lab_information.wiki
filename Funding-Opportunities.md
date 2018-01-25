@@ -18,6 +18,11 @@ Also, successful applications should be shared in the Dropbox: **Langille_Lab_Sh
 * Due Dates: January?
 * Amount: $10,000/year for 2 years (if applied for in 1st year, then just one year of funding)
 
+### [Killam Predoctoral Fellowships](https://www.dal.ca/faculty/gradstudies/funding/scholarships/killam.html)
+* Must also apply for a major national scholarship.
+* Due Date: Mid Jan
+* Amount: $20,000/2 years
+* **You do actually need to apply for this yourself, even though it says on the Dal website that you need to be nominated.**
 
 ## PhD
 ### [NSERC PGS D (or CGS D)](http://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/BellandPostgrad-BelletSuperieures_eng.asp)
@@ -29,8 +34,17 @@ Also, successful applications should be shared in the Dropbox: **Langille_Lab_Sh
 * Amount: $15,000/year for 4 years
 * Note this is an **entrance** scholarship so the due dates are BEFORE you start.
 
+### [Killam Predoctoral Fellowships](https://www.dal.ca/faculty/gradstudies/funding/scholarships/killam.html)
+* Must also apply for a major national scholarship.
+* Due Date: Mid Jan
+* Amount: $20,000/2 years or $30,000 for 2 to 3 years.
+* **You do actually need to apply for this yourself, even though it says on the Dal website that you need to be nominated.**
+
 ## Post-doc
 
+### [Killam Postdoctoral Fellowships](https://www.dal.ca/faculty/gradstudies/postdoctoral/prospective/postdoctoral-fellowships.html)
+* Due Date: Dec. 15th
+* Amount: Up to $55,000/year, benefits, travel allowance to and from Halifax, one-time research allowance of $3000, and a $1000 conference grant.
 
 # Travel Awards
 ### [DMRF Kathryn A. Weldon Travel Award](https://dmrf.ca/files/documents/Application_-_DMRF_Weldon_Travel_Award.pdf)
