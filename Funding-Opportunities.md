@@ -3,6 +3,9 @@ This is a place to list and describe funding opportunities for people in the lab
 
 # Student Scholarships
 ## MSc
+### [NSERC/CIHR CGS](http://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/CGSM-BESCM_eng.asp)
+* Due Date: Dec. 1st
+* Amount: $17,500 for 1 year
 ## PhD
 ## Post-doc
 
