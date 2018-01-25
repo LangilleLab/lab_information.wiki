@@ -47,7 +47,30 @@ Also, successful applications should be shared in the Dropbox: **Langille_Lab_Sh
 * Amount: Up to $55,000/year, benefits, travel allowance to and from Halifax, one-time research allowance of $3000, and a $1000 conference grant.
 
 # Travel Awards
+### [Dal FGS conference travel grant](https://cdn.dal.ca/content/dam/dalhousie/pdf/fgs/funding/conference_travel_grant_(graduate_thesis_students)_extended.pdf)
+* Due date: 1 month before conference
+* Value: up to $500
+* Only eligible for 1 travel grant per degree
+
 ### [DMRF Kathryn A. Weldon Travel Award](https://dmrf.ca/files/documents/Application_-_DMRF_Weldon_Travel_Award.pdf)
 * Due Date ~ End of February
 * Amount: $2000
 * Must have confirmation of abstract acceptance
+
+### [Michael Smith Foreign Study Supplements](http://www.sshrc-crsh.gc.ca/funding-financement/programs-programmes/fellowships/cgs_foreign_study-besc_etudes_etranger-eng.aspx)
+* Due date: set by university
+* Up to $6,000 for 3-6 months
+
+### [Foreign Study Supplements in Taiwan](http://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/Taiwan-Taiwan_eng.asp)
+* Due date: Feb. 1
+* ~$3,900 for 8 weeks, travel starts at the end of June
+
+### [Flaherty Research Scholarship](http://www.icuf.ie/scholarships/james-m-flaherty-program/james-m-flaherty-scholarship/)
+* Due date: ~May-June
+* Value: $10,000 for 4-6 weeks in Ireland
+
+### [Mitacs Globalink Research Award](https://www.mitacs.ca/en/programs/globalink/globalink-research-award)
+* Due date: 3 April
+* Value: $6000 for 12-24 weeks
+
+ 
