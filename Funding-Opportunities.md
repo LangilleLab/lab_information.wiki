@@ -12,6 +12,7 @@ Also, successful applications should be shared in the Dropbox: **Langille_Lab_Sh
 ### [Nova Scotia Graduate Scholarships](https://www.dal.ca/faculty/gradstudies/funding/scholarships/nsgrad.html)
 * Due Dates: Dec. 1st & Feb. 15th
 * Amount: $10,000/year for 2 years
+* Note this is an **entrance** scholarship so the due dates are BEFORE you start.
 
 ### [NSHRF Scotia Scholars Award](https://www.nshrf.ca/scotiascholars)
 * Due Dates: January?
@@ -26,6 +27,7 @@ Also, successful applications should be shared in the Dropbox: **Langille_Lab_Sh
 ### [Nova Scotia Graduate Scholarships](https://www.dal.ca/faculty/gradstudies/funding/scholarships/nsgrad.html)
 * Due Dates: Dec. 1st & Feb. 15th
 * Amount: $15,000/year for 4 years
+* Note this is an **entrance** scholarship so the due dates are BEFORE you start.
 
 ## Post-doc
 
