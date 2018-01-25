@@ -7,11 +7,18 @@ Also, successful applications should be shared in the Dropbox: **Langille_Lab_Sh
 ## MSc
 ### [NSERC/CIHR CGS](http://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/CGSM-BESCM_eng.asp)
 * Due Date: Dec. 1st
-* Amount: $17,500 for 1 year
+* Amount: $17,500/year for 1 year
+### [Nova Scotia Graduate Scholarships](https://www.dal.ca/faculty/gradstudies/funding/scholarships/nsgrad.html)
+* Due Dates: Dec. 1st & Feb. 15th
+* Amount: $10,000/year for 2 years
+
 ## PhD
 ### [NSERC PGS D (or CGS D)](http://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/BellandPostgrad-BelletSuperieures_eng.asp)
 * Due Date: Oct. 15th
 * Amount: $21K (or 35k for CGS D) for 2 to 3 years
+### [Nova Scotia Graduate Scholarships](https://www.dal.ca/faculty/gradstudies/funding/scholarships/nsgrad.html)
+* Due Dates: Dec. 1st & Feb. 15th
+* Amount: $15,000/year for 4 years
 
 ## Post-doc
 
