@@ -9,7 +9,7 @@ Also, successful applications should be shared in the Dropbox: **Langille_Lab_Sh
 * Due Date: Dec. 1st
 * Amount: $17,500 for 1 year
 ## PhD
-### [NSERC PGS D (or CGS D)]()
+### [NSERC PGS D (or CGS D)](http://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/BellandPostgrad-BelletSuperieures_eng.asp)
 * Due Date: Oct. 15th
 * Amount: $21K (or 35k for CGS D) for 2 to 3 years
 
