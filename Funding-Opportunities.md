@@ -60,10 +60,12 @@ Also, successful applications should be shared in the Dropbox: **Langille_Lab_Sh
 ### [Michael Smith Foreign Study Supplements](http://www.sshrc-crsh.gc.ca/funding-financement/programs-programmes/fellowships/cgs_foreign_study-besc_etudes_etranger-eng.aspx)
 * Due date: set by university
 * Up to $6,000 for 3-6 months
+* Must have a CGS award from the tri-council organizations (or a Vanier)
 
 ### [Foreign Study Supplements in Taiwan](http://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/Taiwan-Taiwan_eng.asp)
 * Due date: Feb. 1
 * ~$3,900 for 8 weeks, travel starts at the end of June
+* Must hold NSERC PGS/CGS or Vanier CGS
 
 ### [Flaherty Research Scholarship](http://www.icuf.ie/scholarships/james-m-flaherty-program/james-m-flaherty-scholarship/)
 * Due date: ~May-June
