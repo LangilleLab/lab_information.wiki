@@ -1,7 +1,7 @@
 ### Lab Business
 * [Getting Started in the Lab](https://github.com/LangilleLab/lab_information/wiki/Getting-Started)
 * [Lab Meeting Schedule](https://github.com/LangilleLab/lab_information/wiki/Lab-Meeting-Schedule)
-* [Funding-Opportunities](https://github.com/LangilleLab/lab_information/wiki/Funding-Opportunities)
+* [Funding Opportunities](https://github.com/LangilleLab/lab_information/wiki/Funding-Opportunities)
 
 ### Bioinformatics Tips 
 * [Setting up a Miniconda Environment](https://github.com/LangilleLab/lab_information/wiki/Setup-Miniconda-Environment)
