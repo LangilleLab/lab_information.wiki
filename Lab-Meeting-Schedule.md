@@ -10,5 +10,5 @@ Lab meetings will be every second Thursday from 11-1 unless specified otherwise.
 * Mar. 22nd, **2L3** - Gavin
 * Apr. 5th, **2L3** - Casey
 * Apr. 19th, **2L3** - Morgan
-* May 3rd, **6M** - Karl
+* May 3rd, _No lab meeting_ (but 6M booked)
 * May 17th, **2L3** - Akhilesh
