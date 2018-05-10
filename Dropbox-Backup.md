@@ -5,7 +5,7 @@ We use a Dropbox Business account to backup important directories. This allows r
 We can not for practical reasons backup all files in Dropbox. However, every person can identify a directory within their home directory that will be backed up by Dropbox. You should place all important files (scripts, finalized output files, plots, etc.) within this directory, while temporary, intermediate, configuration, and program files should remain outside of this directory. 
 
 ## Set up
-Simply create a directory within your home directory (e.g. if gavin was setting this up, he would type):
+Simply create a directory within your home directory (e.g. if Gavin was setting this up for himself, he would type):
 ```
 mkdir ~/gavin_backup
 ```
