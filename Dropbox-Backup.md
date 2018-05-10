@@ -14,3 +14,14 @@ Then get someone with sudo access to make a symbolic link to the Dropbox folder 
 ```
 sudo ln -s /home/gavin/gavin_backup/ /home/mlangill/Dropbox/Langille\ Lab\ Team\ Folder/vulcan/
 ```
+
+## Restoring Files
+Currently, we have 5 members of the lab which are listed under the Dropbox Business account (5 is the minimum number of people we have to pay for). Anyone of these people can access the Dropbox Business directories through the web interface. 
+
+If you need a file restored because it was accidentally deleted or you need to go back to a previous version of the file because overwrote the file, then see anyone of the current 5 Dropbox Business members.
+
+* Morgan
+* Andre
+* Gavin
+* Akhilesh
+* Emily
