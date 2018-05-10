@@ -14,6 +14,7 @@ Then get someone with sudo access to make a symbolic link to the Dropbox folder 
 ```
 sudo ln -s /home/gavin/gavin_backup/ /home/mlangill/Dropbox/Langille\ Lab\ Team\ Folder/vulcan/
 ```
+That is it! From then on all files within this directory will be backed up by Dropbox in nearly realtime. 
 
 ## Restoring Files
 Currently, we have 5 members of the lab which are listed under the Dropbox Business account (5 is the minimum number of people we have to pay for). Anyone of these people can access the Dropbox Business directories through the web interface. 
