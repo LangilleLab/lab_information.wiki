@@ -13,6 +13,7 @@
 * [Microbiome Helper Tools Install](https://github.com/LangilleLab/lab_information/wiki/Microbiome-Helper-Tools-Install)  
 * [Other System-wide Installations](https://github.com/LangilleLab/lab_information/wiki/Other-System-wide-Installations)
 * [Adding a New User](https://github.com/LangilleLab/lab_information/wiki/Adding-a-New-User)
+* [Dropbox Backup](https://github.com/LangilleLab/lab_information/wiki/Dropbox-Backup)
 
 ### Other
 * [Submitting Data to ENA](https://github.com/LangilleLab/lab_information/wiki/Submitting-data-to-the-European-Nucleotide-Archive-(ENA))
