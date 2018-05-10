@@ -6,8 +6,9 @@ We can not for practical reasons backup all files in Dropbox. However, every per
 
 ## Set up
 Simply create a directory within your home directory (e.g. if gavin was setting this up, he would type):
-
-```mkdir ~/gavin_backup```
+```
+mkdir ~/gavin_backup
+```
 
 Then get someone with sudo access to make a symbolic link to the Dropbox folder (which resides within Morgan's home directory):
 
