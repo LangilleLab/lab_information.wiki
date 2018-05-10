@@ -1,4 +1,4 @@
-Although the disks are unlikely to fail due to a raidz system (disk redundancy), loss of data is still possible especially from user error (deleting or overwriting files). 
+Although the disks on Vulcan are unlikely to fail due to a raidz system (disk redundancy), loss of data is still possible especially from user error (deleting or overwriting files). 
 
 We use a Dropbox Business account to backup important directories. This allows retrieval of deleted files as well as going back to a previous version. 
 
