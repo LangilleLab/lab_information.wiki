@@ -12,7 +12,7 @@ mkdir ~/gavin_backup
 
 Then get someone with sudo access to make a symbolic link to the Dropbox folder (which resides within Morgan's home directory):
 ```
-sudo ln -s /home/gavin/gavin_backup/ /home/mlangill/Dropbox/Langille\ Lab\ Team\ Folder/vulcan/
+sudo ln -s /home/gavin/gavin_backup/ /home/mlangill/Dropbox/Langille\ Lab\ Team\ Folder/user_backups/
 ```
 That is it! From then on all files within this directory will be backed up by Dropbox in nearly realtime. 
 
