@@ -17,6 +17,8 @@
 * `sudo apt-get install autotools-dev libtool flex bison cmake`
 * `sudo apt-get install libboost-all-dev`
 * `sudo apt-get install libgsl2 gsl-bin`
+* `sudo apt install ecryptfs-utils` (allows encryption of directories)
+
 
 ## Programming
 
