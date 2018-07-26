@@ -14,6 +14,7 @@
 * [Other System-wide Installations](https://github.com/LangilleLab/lab_information/wiki/Other-System-wide-Installations)
 * [Adding a New User](https://github.com/LangilleLab/lab_information/wiki/Adding-a-New-User)
 * [Dropbox Backup](https://github.com/LangilleLab/lab_information/wiki/Dropbox-Backup)
+* [Restarting ssh-guard](https://github.com/LangilleLab/lab_information/wiki/Restarting-ssh-guard)
 
 ### Other
 * [Submitting Data to ENA](https://github.com/LangilleLab/lab_information/wiki/Submitting-data-to-the-European-Nucleotide-Archive-(ENA))
