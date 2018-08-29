@@ -7,7 +7,7 @@ Contacts:
 
 All support requests should be requested by Morgan (unless emergency). 
 
-We can email Scott and Karl directly if needed, but preference is to e-mail support@dal.ca and make sure the following is the first line of the e-mail, with an extra line after it.
+We can email Scott and Karl directly if needed, but preference is to e-mail support@dal.ca and make sure the following is the first line of the e-mail (with the extra line after it).
 ```
 Assignees=+"Research Computing"
 
