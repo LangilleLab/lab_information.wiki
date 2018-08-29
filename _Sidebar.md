@@ -1,6 +1,7 @@
 ### Lab Business
 * [Getting Started in the Lab](https://github.com/LangilleLab/lab_information/wiki/Getting-Started)
 * [Funding Opportunities](https://github.com/LangilleLab/lab_information/wiki/Funding-Opportunities)
+* [Registering New Computer](https://github.com/LangilleLab/lab_information/wiki/Registering-New-Computer)
 
 ### Bioinformatics Tips 
 * [Setting up a Miniconda Environment](https://github.com/LangilleLab/lab_information/wiki/Setup-Miniconda-Environment)
