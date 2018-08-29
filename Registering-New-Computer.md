@@ -1,0 +1,1 @@
+If you are connecting through a wired ethernet connection on Dalhousie Campus you will have to register the MAC address of the computer here: https://wa.its.dal.ca/netreg/
