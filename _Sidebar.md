@@ -10,7 +10,8 @@
 * [SSH Tunneling to use RStudio Server](https://github.com/LangilleLab/lab_information/wiki/RStudio-Server-SSH-Tunneling)
 * [SSH Tunneling to use Jupyter Notebooks](https://github.com/LangilleLab/lab_information/wiki/Jupyter-Notebook-Server-SSH-Tunneling)
 
-### Servers Adminstration
+### Servers Administration
+* [Requesting IT Support](https://github.com/LangilleLab/lab_information/wiki/Requesting-IT-Support)
 * [Microbiome Helper Tools Install](https://github.com/LangilleLab/lab_information/wiki/Microbiome-Helper-Tools-Install)  
 * [Other System-wide Installations](https://github.com/LangilleLab/lab_information/wiki/Other-System-wide-Installations)
 * [Adding a New User](https://github.com/LangilleLab/lab_information/wiki/Adding-a-New-User)
