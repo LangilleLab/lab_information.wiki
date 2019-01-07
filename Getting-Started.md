@@ -12,8 +12,8 @@
 * Request from Morgan access to Slack.
 * Schedule and attend “Responsible Conduct of Research”: http://www.ihrtp.ca/calendar.html
 * See André about mandatory lab safety training.
-* Add lab printer.
-    * Software/Driver: http://www.canon.ca/inetCA/en/products/method/gp/pid/11207
+* Add lab printer (Canon MF731CDW):
+    * Software/Driver: https://www.usa.canon.com/internet/portal/us/home/support/details/printers/color-laser/color-imageclass-mf731cdw
     * If on Mac, when adding the printer ensure you select the protocol LPD (and not the default IPP)
 * Get an account created on the lab Linux server Vulcan. (Gavin can add you)
 * If you have never used Unix before you should walk through this tutorial:
