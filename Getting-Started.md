@@ -9,10 +9,10 @@
 * Request from Morgan to be added to “Langille_Lab_Shared” Dropbox folder
 * Request from Morgan a personal Dropbox shared folder.
 * Request from Morgan to be added to Langille Lab, DalMUG, and CGEB email lists.
-* Create an account with http://asana.com and send Morgan the email you used to sign up.
+* Request from Morgan access to Slack.
 * Schedule and attend “Responsible Conduct of Research”: http://www.ihrtp.ca/calendar.html
 * See André about mandatory lab safety training.
-* Set up for lab printer (Canon MF8380CDW)
+* Add lab printer.
 * Software/Driver: http://www.canon.ca/inetCA/en/products/method/gp/pid/11207
 * If on Mac, when adding the printer ensure you select the protocol LPD (and not the default IPP)
 * Get an account created on the lab Linux server
