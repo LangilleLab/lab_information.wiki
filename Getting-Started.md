@@ -15,7 +15,7 @@
 * Add lab printer.
 * Software/Driver: http://www.canon.ca/inetCA/en/products/method/gp/pid/11207
 * If on Mac, when adding the printer ensure you select the protocol LPD (and not the default IPP)
-* Get an account created on the lab Linux server
+* Get an account created on the lab Linux server Vulcan. (Gavin can add you)
 * If you have never used Unix before you should walk through this tutorial:
 http://korflab.ucdavis.edu/bootcamp.html
 * We have a Google lab calendar which you can edit once your email is added to the Langille lab google group.
