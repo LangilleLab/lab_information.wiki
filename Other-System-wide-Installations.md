@@ -91,3 +91,13 @@ sudo ln -s \
   /usr/local/bin/
 rm /tmp/sratoolkit.tar.gz
 ```
+
+
+## to get R package rgl working (requirement for iRF package)
+
+sudo apt-get install xorg
+sudo apt-get install libx11-dev
+sudo apt-get install libglu1-mesa-dev
+sudo apt-get install libfreetype6-dev
+
+
