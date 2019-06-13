@@ -1,5 +1,5 @@
 ### New to Dalhousie University
-* Apply for Dalhousie banner id with Cheryl in Pharm office. Once you have your banner id go to “mydal” on the main Dalhousie site and click on “New User? Forgot your password?” Then click on “Activate or Lookup my NetID” to get your NetID and email. 
+* Apply for Dalhousie banner id with Lori in Pharm office. Once you have your banner id go to “mydal” on the main Dalhousie site and click on “New User? Forgot your password?” Then click on “Activate or Lookup my NetID” to get your NetID and email. 
 * Note that you can create an alias for your email (i.e. your name rather than your NetID) by following the steps here: https://blogs.dal.ca/mcs/2014/01/personalize-your-dalhousie-email-address. 
 * Get DalCard and complete application for Tupper after-hours access
 
