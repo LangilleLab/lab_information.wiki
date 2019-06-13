@@ -18,4 +18,5 @@
 * Get an account created on the lab Linux server Vulcan. (Gavin can add you)
 * If you have never used Unix before you should walk through this tutorial:
 http://korflab.ucdavis.edu/bootcamp.html
-* We have a Google lab calendar which you can edit once your email is added to the Langille lab google group.
+* We have a Google lab calendar which you can edit once your email is added to the Langille lab google group:
+https://calendar.google.com/calendar?cid=Z2dpamRlcXMxaWVxYmFpZTc1YmhzYjRmZmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
