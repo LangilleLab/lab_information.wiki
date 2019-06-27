@@ -14,7 +14,7 @@ For R 3.6.0 we need to make sure we have the right repo in the source list which
 We next need to make sure to remove any other cran sources from the source-list (if we don't installation will start mixing packages from different sources) (WHICH IS VERY BAD!!!)
 
 
-Once your sure there are no other cran sources in /etc/apt/sources.list we can go ahead and run:
+Once your sure there are no other cran sources in `/etc/apt/sources.list` we can go ahead and run:
 
 `sudo apt-get install r-base`
 
