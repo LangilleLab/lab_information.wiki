@@ -1,6 +1,8 @@
 A Jupyter notebook server can be accessed using SSH tunnelling. Since a Jupyter notebook server belongs to the user that started it, you'll need to make a few changes to its configuration before proceeding.
 
-First, edit your notebook configuration. It lives in `~/.jupyter/jupyter_notebook_config.py` (if it's not there you'll want to install and start Jupyter once to create it):
+First make sure you have the latest version of jupyter installed in your conda environment.
+
+Next, edit your notebook configuration. It lives in `~/.jupyter/jupyter_notebook_config.py` (if it's not there you'll want to install and start Jupyter once to create it, you may need to run `jupyter notebook --generate-config` in your home folder):
 
 ```
 ## The port the notebook server will listen on.
