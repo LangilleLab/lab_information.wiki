@@ -19,3 +19,6 @@ Once your sure there are no other cran sources in `/etc/apt/sources.list` we can
 `sudo apt-get install r-base`
 
 This should reinstall R with the lastest version (assuming you picked the right repo source from earlier). Once this is done make sure to restart any Rstudio sessions that were running and reinstall any packages you were using!
+
+
+![](https://pbs.twimg.com/media/D_BTSuOX4AAEPYg.png:large)
