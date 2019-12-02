@@ -1,6 +1,7 @@
 
-### Access
+### General
 * kronos.pharmacology.dal.ca
+* 24 cores (48 threads), 256GB RAM, and 15TB
 
 ### Hardware
 * Dell R530 Server 1U (Dell 5630)
