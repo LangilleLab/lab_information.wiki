@@ -1,16 +1,16 @@
 
-Access
+### Access
 * kronos.pharmacology.dal.ca
 
-Hardware
+### Hardware
 * Dell R530 Server 1U (Dell 5630)
 * ServiceTag: JR55082
 * Installed Nov 2015 (ITS ticket: 47541)
 
-Location
+### Location
 * AU10
 
-RAID
+### RAID
 *Kronos is set up in a RAID 5 configuration with 5 x (4TB 7.2K RPM SATA 6Gbps 3.5in Hot-plug Hard Drive,13G) drives.
 *The RAID is running using a hardware based PERC H330 Integrated RAID Controller.
 *This is monitored using the MegaCli66 binary installed in /usr/local/sbin/MegaCli64. Also, a wrapper script called “lsi.sh” makes using MegaCli64 much more user friendly. lsi.sh allows you to get the status of the array as well as start rebuilding the array once you replace a bad drive.  
