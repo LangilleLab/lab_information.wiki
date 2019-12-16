@@ -2,5 +2,5 @@ The Langille Lab has access to various high performance computing. Links to each
 
 * [Kronos](kronos)
 * [Vulcan](vulcan)
-* Andoria
+* [Andoria](andoria)
 * Compute Canada
