@@ -1,7 +1,7 @@
 
 ### General
 * andoria.pharmacology.dal.ca
-* XX cores (XX threads), 376GB RAM, and 176TB
+* 32 cores, 376GB RAM, and 176TB
 * CentOS Linux release 7.5.1804
 
 ### Hardware
