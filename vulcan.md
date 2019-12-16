@@ -5,8 +5,8 @@
 * Ubuntu Server 16.04
 
 ### Hardware
-* SuperMicro 4U (Sold by Aspen Systems Inc)
-* Installed Aug. 2018 (ITS ticket: 157630)
+* ? (Sold by Aspen Systems Inc)
+* Installed Aug. 2017 (ITS ticket: 157630)
 
 ### Location
 * Killam B269 
