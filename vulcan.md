@@ -2,6 +2,7 @@
 ### General
 * vulcan.pharmacology.dal.ca
 * 40 cores (80 threads), 1.5TB RAM, and 33TB
+* 1.7TB of SSD @ /scratch (for temporary storage of files for fast read/writing). 
 * Ubuntu Server 16.04
 
 ### Hardware
