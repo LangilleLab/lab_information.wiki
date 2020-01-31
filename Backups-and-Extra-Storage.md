@@ -6,6 +6,12 @@
 ```
 mkdir /home/mlangill/mlangill_backup
 ```
+* Then you can move or copy important files into that directory and they will be automatically backed up another server (i.e. Andoria). This backup happens each night. 
+* You can also create symlinks to files or directories within this backup directory to other directories to avoid moving files around. For example, if you were working on an important project located at `/home/mlangill/project1`, you can back it up by creating a symlink:
+```
+ln -s /home/mlangill/project1 /home/mlangill/backups/
+```
+
 ## Extra Storage
 * Storage space is limited on lab servers. Files that are not used often (e.g. archived sequencing or project folders) can be removed and stored on the andoria server easily.
 * There is a directory on both Kronos and Vulcan that is mounted to andoria, meaning that any files placed there will be copied to andoria. Once copied over the files in your home directory can then be removed, which will free up disk space on Kronos or Vulcan. 
