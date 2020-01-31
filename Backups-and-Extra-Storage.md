@@ -24,5 +24,5 @@ ln -s /home/mlangill/project1 /home/mlangill/backups/
 sudo mkdir andre
 sudo mv large_file /home/storage/andre
 ```
-* NOTE that the mv command will generate a warning which can be ignored: "mv: failed to preserve ownership for".
+* NOTE: that the `mv` command will generate a warning which can be ignored: `mv: failed to preserve ownership for`.
 * Alternatively you can first copy and then remove the files and this will not generate a warning but the result is the same.
