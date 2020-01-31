@@ -12,6 +12,7 @@
 
 ### Servers Administration
 * [Servers](servers)
+* [Backups and Extra Storage](backups)
 * [Requesting IT Support](https://github.com/LangilleLab/lab_information/wiki/Requesting-IT-Support)
 * [Microbiome Helper Tools Install](https://github.com/LangilleLab/lab_information/wiki/Microbiome-Helper-Tools-Install)  
 * [Other System-wide Installations](https://github.com/LangilleLab/lab_information/wiki/Other-System-wide-Installations)
