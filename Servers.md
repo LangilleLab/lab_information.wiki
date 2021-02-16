@@ -4,4 +4,4 @@ The Langille Lab has access to various high performance computing. Links to each
 * [Kronos](kronos)
 * [Vulcan](vulcan)
 * [Andoria](andoria)
-* Compute Canada
+* [Compute Canada](https://github.com/LangilleLab/lab_information/wiki/Compute-Canada-servers)
