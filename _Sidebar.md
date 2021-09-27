@@ -17,7 +17,6 @@
 * [Microbiome Helper Tools Install](https://github.com/LangilleLab/lab_information/wiki/Microbiome-Helper-Tools-Install)  
 * [Other System-wide Installations](https://github.com/LangilleLab/lab_information/wiki/Other-System-wide-Installations)
 * [Adding a New User](https://github.com/LangilleLab/lab_information/wiki/Adding-a-New-User)
-* [Dropbox Backup](https://github.com/LangilleLab/lab_information/wiki/Dropbox-Backup)
 * [Restarting ssh-guard](https://github.com/LangilleLab/lab_information/wiki/Restarting-ssh-guard)
 * [Updating R](https://github.com/LangilleLab/lab_information/wiki/Updating-R-on-vulcan)
 * [Using Compute Canada servers](https://github.com/LangilleLab/lab_information/wiki/Compute-Canada-servers)
