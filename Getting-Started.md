@@ -10,6 +10,7 @@
 * (Pharm grad students only) Schedule and attend “Responsible Conduct of Research”: http://www.ihrtp.ca/calendar.html 
 * See André about mandatory lab safety training.
 * Add lab printer (Canon MF731CDW):
+    * langille-printer.pharmacology.dal.ca
     * Software/Driver: https://www.usa.canon.com/internet/portal/us/home/support/details/printers/color-laser/color-imageclass-mf731cdw
     * If on Mac, when adding the printer ensure you select the protocol LPD (and not the default IPP)
 * Get an account created on the lab Linux server Vulcan. (Gavin can add you)
