@@ -21,8 +21,8 @@ ln -s /home/mlangill/project1 /home/mlangill/backups/
 * Files should be place in a subdirectory with the correct username.
 * #For example:
 ```
-sudo mkdir andre
-sudo mv large_file /home/storage/andre
+sudo mkdir /home/storage/mlangill
+sudo mv large_file /home/storage/mlangill
 ```
 * NOTE: that the `mv` command will generate a warning which can be ignored: `mv: failed to preserve ownership for`.
 * Alternatively you can first copy and then remove the files and this will not generate a warning but the result is the same.
