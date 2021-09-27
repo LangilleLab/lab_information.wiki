@@ -5,12 +5,9 @@
 
 ### New to Langille Lab
 * Get lab keys (eventually card reader access) from Luisa at Pharmacology office
-* Make a Dropbox account (if you don’t already use it).
-* Request from Morgan to be added to “Langille_Lab_Shared” Dropbox folder
-* Request from Morgan a personal Dropbox shared folder.
-* Request from Morgan to be added to Langille Lab, DalMUG, and CGEB email lists.
 * Request from Morgan access to Slack.
-* Schedule and attend “Responsible Conduct of Research”: http://www.ihrtp.ca/calendar.html
+* Request from Morgan to be added to the DalMUG and ICG email lists.
+* (Pharm grad students only) Schedule and attend “Responsible Conduct of Research”: http://www.ihrtp.ca/calendar.html 
 * See André about mandatory lab safety training.
 * Add lab printer (Canon MF731CDW):
     * Software/Driver: https://www.usa.canon.com/internet/portal/us/home/support/details/printers/color-laser/color-imageclass-mf731cdw
