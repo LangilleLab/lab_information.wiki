@@ -1,7 +1,6 @@
 # About
 This is a place to list and describe funding opportunities for people in the lab (students, post-docs, etc.) including scholarships, fellowships, and travel awards. Feel free to add new sources of funding you find and also update existing ones. 
 
-Also, successful applications should be shared in the Dropbox: **Langille_Lab_Shared/Scholarships**.
 
 # Student Scholarships
 ## MSc
