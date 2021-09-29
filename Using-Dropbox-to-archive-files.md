@@ -9,9 +9,9 @@
 
 ## Setup
 * Dropbox Uploader is already installed on Vulcan and Kronos for all users. 
-* Ask Morgan for a Dropbox Uploader config file. He will provide you with a dropbox URL to download your unique config file. Then run the following to download and place it in your home directory:
+* Ask Morgan for a Dropbox Uploader config file. He will provide you with a dropbox URL to download your unique config file. Then run the following to download and place it in your home directory (replace `<url>` with the url Morgan gives you):
 ```
-wget -O ~/.dropbox_uploader <url_that_morgan_gives_you>
+wget -O ~/.dropbox_uploader <url>
 ```
 
 * Save this file in your home directory as **~/.dropbox_uploader**. This file authenticates to the Langille Lab Dropbox account and is unique for each user. 
