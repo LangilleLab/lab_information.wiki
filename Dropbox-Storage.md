@@ -9,7 +9,30 @@
 * Dropbox Uploader is already installed on Vulcan and Kronos for all users. 
 * Ask Morgan for a Dropbox Uploader config file.
 * Place this file **.dropbox_uploader** in your home directory on the lab server (~/). This file is what authenticates to the Langille Lab Dropbox account and is unique for each user. 
-* Now run the command ```dropbox_uploader.sh```. If you see information about usage, you are all set. If you get `This is the first time you run this script, ...` then your config file is not saved in the correct location or is not set up properly.
+* Now run the command 
+```
+dropbox_uploader.sh
+```
+
+If you see information about usage, you are all set. If you get `This is the first time you run this script, ...` then your config file is not saved in the correct location or is not set up properly.
 
 ## Usage
 * Check out the main Dropbox Uploader [README](https://github.com/andreafabrizi/Dropbox-Uploader/blob/master/README.md) documentation
+* In general you will want to use the `-s` flag to skip files that were previously uploaded (it checks hashes of files so if you changed a file it will re-upload when using this flag even if the name is the same).
+* If I had the directory "project1" which I wanted to upload I would run the following command (note the trailing */*)
+  
+  `dropbox_uploader.sh -s upload project1 /`
+
+* After ensuring that all files are uploaded, you can then remove your files locally.
+ 
+## Tips
+* If you get the following error, ensure that you fix the error before removing any files
+
+`Some error occured. rerun the script with "-d" option and check the output and logfile:`
+
+* You can run the same upload command and if some files failed to upload. If you continue to get the same error it could be due to permissions on some of the files. 
+* If you are uploading many files (hundreds or thousands) then you may want to save the output to a log file and then grep for specific errors within the output:
+```
+dropbox_uploader.sh -s upload project1 / 2>&1 > ~/dropbox_uploader.log
+grep -i error ~/dropbox_uploader.log
+```
