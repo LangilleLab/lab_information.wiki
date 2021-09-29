@@ -8,7 +8,7 @@
 ## Setup
 * Dropbox Uploader is already installed on Vulcan and Kronos for all users. 
 * Ask Morgan for a Dropbox Uploader config file.
-* Place this file **.dropbox_uploader** in your home directory on the lab server (~/). This file is what authenticates to the Langille Lab Dropbox account and is unique for each user. 
+* Save this file in your home directory as **~/.dropbox_uploader**. This file authenticates to the Langille Lab Dropbox account and is unique for each user. 
 * Now run the command 
 ```
 dropbox_uploader.sh
@@ -25,7 +25,29 @@ If you see information about usage, you are all set. If you get `This is the fir
 
 * After ensuring that all files are uploaded, you can then remove your files locally.
  
-## Tips
+## Browsing uploaded files on Dropbox
+* To see a simple list of files on Dropbox
+```
+dropbox_uploader.sh list
+```
+
+*You can also browse within directories
+
+```
+dropbox_uploader.sh list /project1
+```
+
+* For more extensive browsing use the interactive `dropShell.sh`
+```
+dropShell.sh
+```
+```
+help
+```
+
+* **Supported commands: ls, cd, pwd, get, put, cat, rm, mkdir, mv, cp, free, lls, lpwd, lcd, help, exit ** 
+
+## Errors
 * If you get the following error, ensure that you fix the error before removing any files
 
 `Some error occured. rerun the script with "-d" option and check the output and logfile:`
