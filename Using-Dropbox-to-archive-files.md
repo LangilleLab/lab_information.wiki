@@ -1,4 +1,4 @@
-# Using Dropbox to archive files
+
 
 * The Langille Lab has a Business Dropbox account with "Unlimited" storage.
 * Instead of using the regular "syncing" dropbox client, we can use Dropbox Uploader (https://github.com/andreafabrizi/Dropbox-Uploader) 
