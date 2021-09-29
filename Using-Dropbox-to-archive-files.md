@@ -1,5 +1,5 @@
 
-
+## About
 * The Langille Lab has a Business Dropbox account with "Unlimited" storage.
 * Instead of using the regular "syncing" dropbox client, we can use Dropbox Uploader (https://github.com/andreafabrizi/Dropbox-Uploader) 
 * This cloud storage provides a location to upload files that are not routinely required. 
