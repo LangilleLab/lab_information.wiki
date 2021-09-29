@@ -23,7 +23,7 @@ If you see information about usage, you are all set. If you get `This is the fir
   
   `dropbox_uploader.sh -s upload project1 /`
 
-* After ensuring that all files are uploaded, you can then remove your files locally.
+* After ensuring that all files are uploaded (see below), you can then remove your files locally.
  
 ## Browsing uploaded files on Dropbox
 * To see a simple list of files on Dropbox
