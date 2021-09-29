@@ -4,6 +4,8 @@
 * Instead of using the regular "syncing" dropbox client, we can use Dropbox Uploader (https://github.com/andreafabrizi/Dropbox-Uploader) 
 * This cloud storage provides a location to upload files that are not routinely required. 
 * This helps with archiving projects and freeing up space on our servers (e.g. kronos and vulcan).
+* Before, uploading files to Dropbox you should remove unnecessary files and compress directories as much as possible. 
+* We tested an upload of 1 Tb over 1000 files and it finished in approximately 24 hours. 
 
 ## Setup
 * Dropbox Uploader is already installed on Vulcan and Kronos for all users. 
