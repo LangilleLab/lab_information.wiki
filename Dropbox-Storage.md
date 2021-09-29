@@ -12,3 +12,4 @@
 * Now run the command ```dropbox_uploader.sh```. If you see information about usage, you are all set. If you get `This is the first time you run this script, ...` then your config file is not saved in the correct location or is not set up properly.
 
 ## Usage
+* Check out the main Dropbox Uploader [README](https://github.com/andreafabrizi/Dropbox-Uploader/blob/master/README.md) documentation
