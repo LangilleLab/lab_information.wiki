@@ -31,7 +31,7 @@ If you see information about usage, you are all set. If you get `This is the fir
 dropbox_uploader.sh list
 ```
 
-*You can also browse within directories
+* You can also browse within directories
 
 ```
 dropbox_uploader.sh list /project1
@@ -45,7 +45,7 @@ dropShell.sh
 help
 ```
 
-* **Supported commands: ls, cd, pwd, get, put, cat, rm, mkdir, mv, cp, free, lls, lpwd, lcd, help, exit ** 
+* **Supported commands: ls, cd, pwd, get, put, cat, rm, mkdir, mv, cp, free, lls, lpwd, lcd, help, exit**
 
 ## Errors
 * If you get the following error, ensure that you fix the error before removing any files
