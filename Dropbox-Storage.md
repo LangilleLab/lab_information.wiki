@@ -8,7 +8,7 @@
 ## Setup
 * Dropbox Uploader is already installed on Vulcan and Kronos for all users. 
 * Ask Morgan for a Dropbox Uploader config file.
-* Place this file `.dropbox_uploader` in your home directory on the lab server (~/)
-* Run the command ```dropbox_uploader```. If you see information about usage, you are all set. If you get `This is the first time you run this script, ...` then your config file is not saved in the correct location or is not set up properly.
+* Place this file **.dropbox_uploader** in your home directory on the lab server (~/). This file is what authenticates to the Langille Lab Dropbox account and is unique for each user. 
+* Now run the command ```dropbox_uploader.sh```. If you see information about usage, you are all set. If you get `This is the first time you run this script, ...` then your config file is not saved in the correct location or is not set up properly.
 
 ## Usage
