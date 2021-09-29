@@ -19,7 +19,7 @@ If you see information about usage, you are all set. If you get `This is the fir
 ## Usage
 * Check out the main Dropbox Uploader [README](https://github.com/andreafabrizi/Dropbox-Uploader/blob/master/README.md) documentation
 * In general you will want to use the `-s` flag to skip files that were previously uploaded (it checks hashes of files so if you changed a file it will re-upload when using this flag even if the name is the same).
-* If I had the directory "project1" which I wanted to upload I would run the following command (note the trailing */*)
+* Example, if I had the directory **project1** which I wanted to upload I would run the following command (note the trailing */*)
   
   `dropbox_uploader.sh -s upload project1 /`
 
