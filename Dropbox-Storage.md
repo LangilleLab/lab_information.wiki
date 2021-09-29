@@ -30,7 +30,7 @@ If you see information about usage, you are all set. If you get `This is the fir
 
 `Some error occured. rerun the script with "-d" option and check the output and logfile:`
 
-* You can run the same upload command and if some files failed to upload. If you continue to get the same error it could be due to permissions on some of the files. 
+* You may want to re-run the same exact command and hopefully the files that failed to upload will get correctly uploaded the second time. If you continue to get the same error it could be due to permissions on some of the files. 
 * If you are uploading many files (hundreds or thousands) then you may want to save the output to a log file and then grep for specific errors within the output:
 ```
 dropbox_uploader.sh -s upload project1 / 2>&1 > ~/dropbox_uploader.log
