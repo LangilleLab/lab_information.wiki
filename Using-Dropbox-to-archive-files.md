@@ -71,7 +71,8 @@ mkdir ~/dropbox_mount
 rclone mount user_backup: ~/dropbox_mount 
 ```
 
-## Making archives. If you have a project that you would like to compress and store as a single file just use a tar command (Note: the `-I pigz` option allows parallelization of the gzipping which speeds things up). 
+## Making archives. 
+* If you have a project that you would like to compress and store as a single file just use a tar command (Note: the `-I pigz` option allows parallelization of the gzipping which speeds things up). 
 ```
 tar cf your_project.tar.gz your_path_to_project/project -I pigz
 ```
