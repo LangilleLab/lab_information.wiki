@@ -31,7 +31,9 @@ client_secret = gdbjkasg
 token = {"access_token":"sl.A5wOhOxybg=dg;=aglgauZ_-x8EfvMfa2VD-Z9jxu0tPrVHP3YUhDI3yg41e9B7BNcvE1nEcez-CSOt5YXp3-nDGZPpbvCI0rtqmhT2aiicCdnT4zFWGn9kkLBv9IgndklsgajHZVmUwXxh6w","token_type":"bearer","refresh_token":"r4VMcqdEvmIAAAAAAAAAAXu5E0Fvo5BhkHt9MQDb8aBZCGhg-YWbKKwUpF7X6uZj","expiry":"2021-10-05T16:23:07.487353-03:00"}
 ```
 
-* Now run the command 
+* Take note of the name on the first line, it will be something like "user_backup". You will need this name for all commands.
+
+* You can check to see the contents of dropbox at 
 ```
 rclone 
 ```
