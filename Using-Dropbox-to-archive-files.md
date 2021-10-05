@@ -8,18 +8,32 @@
 * Upload speeds from vulcan to dropbox is about 1GB per minute. 
 
 ## Setup
-* rClone is already installed on Vulcan and Kronos for all users. 
-* Ask Morgan for a rClone config file called rclone.conf and place it in ~/.config/rclone/ 
-```
-mkdir -p ~/.config/rclone/
-mv rclone.conf ~/.config/rclone/
+* rClone is already installed on Vulcan and Kronos for all users.
+* Each user needs their own config file which authenticates to the Langille Lab Dropbox account and is unique for each user.
+* Create an empty config file at ~/.config/rclone/rclone.conf
 
 ```
+rclone config touch
+```
 
-* Save this file in your home directory as **~/.dropbox_uploader**. This file authenticates to the Langille Lab Dropbox account and is unique for each user. 
+* Ask Morgan for a new rclone config account, and add that information to your rclone.conf file:
+
+```
+nano ~/.config/rclone/rclone.conf
+```
+
+For example the contents should look something like this:
+```
+[jacob_backup]
+type = dropbox
+client_id = nfoeui02
+client_secret = gdbjkasg
+token = {"access_token":"sl.A5wOhOxybg=dg;=aglgauZ_-x8EfvMfa2VD-Z9jxu0tPrVHP3YUhDI3yg41e9B7BNcvE1nEcez-CSOt5YXp3-nDGZPpbvCI0rtqmhT2aiicCdnT4zFWGn9kkLBv9IgndklsgajHZVmUwXxh6w","token_type":"bearer","refresh_token":"r4VMcqdEvmIAAAAAAAAAAXu5E0Fvo5BhkHt9MQDb8aBZCGhg-YWbKKwUpF7X6uZj","expiry":"2021-10-05T16:23:07.487353-03:00"}
+```
+
 * Now run the command 
 ```
-dropbox_uploader.sh
+rclone 
 ```
 
 If you see information about usage, you are all set. If you get `This is the first time you run this script, ...` then your config file is not saved in the correct location or is not set up properly.
