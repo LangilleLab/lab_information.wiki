@@ -1,17 +1,19 @@
 
 ## About
 * The Langille Lab has a Business Dropbox account with "Unlimited" storage.
-* Instead of using the regular "syncing" dropbox client, we can use Dropbox Uploader (https://github.com/andreafabrizi/Dropbox-Uploader) 
+* Instead of using the regular "syncing" dropbox client (which takes too many resources), we can use [rClone](https://rclone.org/)
 * This cloud storage provides a location to upload files that are not routinely required. 
 * This helps with archiving projects and freeing up space on our servers (e.g. kronos and vulcan).
 * Before, uploading files to Dropbox you should remove unnecessary files and compress directories as much as possible. 
-* We tested an upload of 1 Tb over 1000 files and it finished in approximately 24 hours. 
+* Upload speeds from vulcan to dropbox is about 1GB per minute. 
 
 ## Setup
-* Dropbox Uploader is already installed on Vulcan and Kronos for all users. 
-* Ask Morgan for a Dropbox Uploader config file. He will provide you with a dropbox URL to download your unique config file. Then run the following to download and place it in your home directory (replace `<url>` with the url Morgan gives you):
+* rClone is already installed on Vulcan and Kronos for all users. 
+* Ask Morgan for a rClone config file called rclone.conf and place it in ~/.config/rclone/ 
 ```
-wget -O ~/.dropbox_uploader <url>
+mkdir -p ~/.config/rclone/
+mv rclone.conf ~/.config/rclone/
+
 ```
 
 * Save this file in your home directory as **~/.dropbox_uploader**. This file authenticates to the Langille Lab Dropbox account and is unique for each user. 
