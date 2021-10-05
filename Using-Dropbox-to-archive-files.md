@@ -24,7 +24,7 @@ nano ~/.config/rclone/rclone.conf
 
 For example the contents should look something like this:
 ```
-[jacob_backup]
+[morgan_backup]
 type = dropbox
 client_id = nfoeui02
 client_secret = gdbjkasg
@@ -33,52 +33,45 @@ token = {"access_token":"sl.A5wOhOxybg=dg;=aglgauZ_-x8EfvMfa2VD-Z9jxu0tPrVHP3YUh
 
 * Take note of the name on the first line, it will be something like "user_backup". You will need this name for all commands.
 
-* You can check to see the contents of dropbox at 
+* You can test that everything is ok, but doing a listing of your files on dropbox (should be empty) 
 ```
-rclone 
+rclone ls user_backup:
 ```
 
-If you see information about usage, you are all set. If you get `This is the first time you run this script, ...` then your config file is not saved in the correct location or is not set up properly.
 
 ## Usage
-* Check out the main Dropbox Uploader [README](https://github.com/andreafabrizi/Dropbox-Uploader/blob/master/README.md) documentation
-* In general you will want to use the `-s` flag to skip files that were previously uploaded (it checks hashes of files so if you changed a file it will re-upload when using this flag even if the name is the same).
-* Example, if I had the directory **project1** which I wanted to upload I would run the following command (note the trailing */*)
+* A list of all commands are listed on the [rClone website](https://rclone.org/commands/)
+* The main ones to check out are [copy](https://rclone.org/commands/rclone_copy/) and [sync](https://rclone.org/commands/rclone_sync/)
+* Example 1, if I wanted up upload a single file (note, `-P` flag shows progress:
+```
+rclone copy -P project1.tar.gz  user_backup:projects/
+```
+ 
+* Example2, if I had the directory **project2** which I wanted to upload I would run the following command (note the trailing */*)
   
-  `dropbox_uploader.sh -s upload project1 /`
+  `rclone -P sync project2 user_backup:/project2/`
 
 * After ensuring that all files are uploaded (see below), you can then remove your files locally.
  
 ## Browsing uploaded files on Dropbox
-* To see a simple list of files on Dropbox
+* To see a simple list of directories on Dropbox
 ```
-dropbox_uploader.sh list
-```
-
-* You can also browse within directories
-
-```
-dropbox_uploader.sh list /project1
+rclone lsd user_backup:
 ```
 
-* For more extensive browsing use the interactive `dropShell.sh`
+* To view a graphical tree structure of your files try:
 ```
-dropShell.sh
-```
-```
-help
+rclone tree user_backup:
 ```
 
-* **Supported commands: ls, cd, pwd, get, put, cat, rm, mkdir, mv, cp, free, lls, lpwd, lcd, help, exit**
+* You can even mount your entire dropbox space to a local directory for easier browsing and transferring of files 
 
-## Errors
-* If you get the following error, ensure that you fix the error before removing any files
-
-`Some error occured. rerun the script with "-d" option and check the output and logfile:`
-
-* You may want to re-run the same exact command and hopefully the files that failed to upload will get correctly uploaded the second time. If you continue to get the same error it could be due to permissions on some of the files. 
-* If you are uploading many files (hundreds or thousands) then you may want to save the output to a log file and then grep for specific errors within the output:
 ```
-dropbox_uploader.sh -s upload project1 / 2>&1 > ~/dropbox_uploader.log
-grep -i error ~/dropbox_uploader.log
+mkdir ~/dropbox_mount
+rclone mount user_backup: ~/dropbox_mount 
+```
+
+## Making archives. If you have a project that you would like to compress and store as a single file just use a tar command (Note: the `-I pigz` option allows parallelization of the gzipping which speeds things up). 
+```
+tar cf your_project.tar.gz your_path_to_project/project -I pigz
 ```
