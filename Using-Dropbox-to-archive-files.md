@@ -49,7 +49,7 @@ rclone copy -P project1.tar.gz  user_backup:projects/
  
 * Example2, if I had the directory **project2** which I wanted to upload I would run the following command (note the trailing */*)
   
-  `rclone -P sync project2 user_backup:/project2/`
+  `rclone -P sync project2 user_backup:project2/`
 
 * After ensuring that all files are uploaded (see below), you can then remove your files locally.
  
