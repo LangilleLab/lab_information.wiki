@@ -6,7 +6,7 @@
 * Ubuntu Server 16.04
 
 ### Hardware
-* ? (Sold by Aspen Systems Inc)
+* SuperMicro SYS-8048B-TR4FT (Sold by Aspen Systems Inc)
 * Installed Aug. 2017 (ITS ticket: 157630)
 
 ### Location
