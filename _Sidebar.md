@@ -21,6 +21,7 @@
 * [Restarting ssh-guard](https://github.com/LangilleLab/lab_information/wiki/Restarting-ssh-guard)
 * [Updating R](https://github.com/LangilleLab/lab_information/wiki/Updating-R-on-vulcan)
 * [Using Compute Canada servers](https://github.com/LangilleLab/lab_information/wiki/Compute-Canada-servers)
+* [Folder encryption](https://github.com/LangilleLab/lab_information/wiki/Creating-an-encrpted-folder)
 
 ### Other
 * [Submitting Data to ENA](https://github.com/LangilleLab/lab_information/wiki/Submitting-data-to-the-European-Nucleotide-Archive-(ENA))
