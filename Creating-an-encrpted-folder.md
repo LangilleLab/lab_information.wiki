@@ -11,4 +11,4 @@ Simply just run the following command:
 
 This will open a wizard that will help you create a folder in your home directory called: `Private`
 
-Note: Choose a different passphrase than your login. Write down your password on something physical and keep it in a place that cannot be lost. There is no where to recover your data if you lose this pass phrase. 
+Note: Choose a different passphrase than your login. Write down your password on something physical and keep it in a place that cannot be lost. There is no way to recover your data if you lose this pass phrase. 
