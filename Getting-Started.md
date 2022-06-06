@@ -19,4 +19,4 @@
 http://korflab.ucdavis.edu/bootcamp.html
 * We have a Google lab calendar which you can edit once your email is added to the Langille lab google group:
 https://calendar.google.com/calendar?cid=Z2dpamRlcXMxaWVxYmFpZTc1YmhzYjRmZmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
-* Information 
+* Start reviewing content for [Microbiome for Beginners](https://github.com/LangilleLab/microbiome_helper/wiki/Microbiome-for-beginners)
