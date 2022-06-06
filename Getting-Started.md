@@ -14,7 +14,7 @@
     * Add network printer using this address: langille-printer.pharmacology.dal.ca
     * If on Mac, when adding the printer ensure you select the protocol LPD (and not the default IPP)
 * Get an account created on the lab Linux servers Kronos and Vulcan.
-* View presentation about [Servers](servers)
+* View presentation and browse information about lab [servers](servers)
 * If you have never used Unix before you should walk through this tutorial:
 http://korflab.ucdavis.edu/bootcamp.html
 * We have a Google lab calendar which you can edit once your email is added to the Langille lab google group:
