@@ -13,7 +13,7 @@
     * Install drivers: https://www.usa.canon.com/internet/portal/us/home/support/details/printers/color-laser/color-imageclass-mf731cdw
     * Add network printer using this address: langille-printer.pharmacology.dal.ca
     * If on Mac, when adding the printer ensure you select the protocol LPD (and not the default IPP)
-* Get an account created on the lab Linux server Vulcan.
+* Get an account created on the lab Linux servers Krono and Vulcan.
 * If you have never used Unix before you should walk through this tutorial:
 http://korflab.ucdavis.edu/bootcamp.html
 * We have a Google lab calendar which you can edit once your email is added to the Langille lab google group:
