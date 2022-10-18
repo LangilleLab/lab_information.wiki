@@ -4,6 +4,16 @@
 * In all cases, [Dalhousie's Travel Policies](https://www.dal.ca/dept/financial-services/For-Staff-and-Faculty/travel.html) supersedes any information on this page. 
 * If any information below is not clear, then please ask questions (and then edit this page to make it better)!
 
+## Who decides when/where I travel?
+* Usually, Morgan will bring up travel opportunities to members of the lab.
+* Travel is always optional and any concerns with suggested travel should be clearly addressed to Morgan. 
+* For new members of the lab, travel usually coincides with having research results or if deemed a good learning opportunity. 
+* If you are interested in attending a particular conference or workshop, you can bring it to Morgan's attention. Be sure to have a brief rationale of why you think is a good opportunity for training and/or research dissemination. 
+
+## Abstract Submission & Registration
+* If attending a conference, then it is expected that you would be presenting an "abstract". This abstract needs to be reviewed by all co-authors including Morgan before being submitted by the conference deadline.
+* Registration is sometimes done at the same time as the abstract submission or soon afterwards. If possible be sure to register early enough to be eligible for any "early-bird" deadlines. 
+
 ## Posters
 
 ## Expenses
