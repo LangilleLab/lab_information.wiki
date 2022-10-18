@@ -2,7 +2,7 @@
 * [Getting Started in the Lab](https://github.com/LangilleLab/lab_information/wiki/Getting-Started)
 * [Funding Opportunities](https://github.com/LangilleLab/lab_information/wiki/Funding-Opportunities)
 * [Registering New Computer on Dal Network](https://github.com/LangilleLab/lab_information/wiki/Registering-New-Computer)
-
+* [Travel](Travel)
 ### Bioinformatics Tips 
 * [Setting up a Miniconda Environment](https://github.com/LangilleLab/lab_information/wiki/Setup-Miniconda-Environment)
 * [tmux Quick Reference](https://github.com/LangilleLab/lab_information/wiki/tmux-Quick-Reference)
