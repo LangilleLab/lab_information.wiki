@@ -20,9 +20,9 @@
 * Scientific posters are important and time-consuming presentations to prepare
 * Drafts of posters require review by Morgan and optionally by other lab members before printing. This will be done via a set presentation time or via Slack. 
 * Posters can be printed at:
-    * Dal's [Cellular & Molecular Digital Imaging Facility](https://medicine.dal.ca/research/cmdi.html)
+    * Dal's [Cellular & Molecular Digital Imaging Facility](https://medicine.dal.ca/research/cmdi.html) (they will direct bill Morgan)
     * OR
-    * [ImageHouse](http://www.imagehouse.ns.ca/)
+    * [ImageHouse](http://www.imagehouse.ns.ca/) (you can use p-card or personal credit card followed by reimbursement)
 
 ## Travel Expenses
 * Each of the following are typical (and often used) expenses that are reimbursed through the lab:
