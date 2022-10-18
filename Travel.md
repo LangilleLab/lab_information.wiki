@@ -20,7 +20,8 @@
 * Drafts of posters require review by Morgan and optionally by other lab members before printing. This will be done via a set presentation time or via Slack. 
 * Posters can be printed at:
     * Dal's [Cellular & Molecular Digital Imaging Facility](https://medicine.dal.ca/research/cmdi.html)
-
+    * OR
+    * [ImageHouse](http://www.imagehouse.ns.ca/)
 
 ## Travel Expenses
 * Each of the following are typical (and often used) expenses that are reimbursed through the lab:
