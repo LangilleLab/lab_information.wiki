@@ -17,7 +17,12 @@
 
 ## Posters
 
-## Expenses
-
+## Travel Expenses
+* Each of the following are typical (and often used) expenses that are reimbursed through the lab:
+** Conference registration and associated fees
+** Travel to/from airports (e.g. taxi, bus, or personal car kms)
+** Airfare (economy class only)
+** Food (no alcohol) 
+*** fdfd 
 
 ## Reimbursement
