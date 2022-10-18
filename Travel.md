@@ -16,6 +16,11 @@
 * Registration and any abstract fees can be charged to the lab "p-card". 
 
 ## Posters
+* Scientific posters are important and time-consuming presentations to prepare
+* Drafts of posters require review by Morgan and optionally by other lab members before printing. This will be done via a set presentation time or via Slack. 
+* Posters can be printed at:
+    * Dal's [Cellular & Molecular Digital Imaging Facility](https://medicine.dal.ca/research/cmdi.html)
+
 
 ## Travel Expenses
 * Each of the following are typical (and often used) expenses that are reimbursed through the lab:
@@ -26,6 +31,7 @@
     * Airfare (economy class only)
         * Airfares range tremendously so try to find reasonable flight costs. However, the cheapest flight isn't always necessary (e.g. direct flights over multiple stops should be preferred, and unreliable budget airlines can be avoided). 
     * Food (no alcohol)
+        * Meals can be reimbursed via receipts or simply claimed "per diem" (i.e. set amount is provided per meal without receipts)
  
 
 ## Reimbursement
