@@ -19,10 +19,13 @@
 
 ## Travel Expenses
 * Each of the following are typical (and often used) expenses that are reimbursed through the lab:
-** Conference registration and associated fees
-** Travel to/from airports (e.g. taxi, bus, or personal car kms)
-** Airfare (economy class only)
-** Food (no alcohol) 
-*** fdfd 
+    * Conference registration and associated fees
+    * Travel to/from airports (e.g. taxi, bus, or personal car kms)
+    * Accommodations
+        * Generally, up to one day before and one day after the scheduled conference/workshop is allowed. 
+    * Airfare (economy class only)
+        * Airfares range tremendously so try to find reasonable flight costs. However, the cheapest flight isn't always necessary (e.g. direct flights over multiple stops should be preferred, and unreliable budget airlines can be avoided). 
+    * Food (no alcohol)
+ 
 
 ## Reimbursement
