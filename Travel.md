@@ -24,6 +24,12 @@
     * OR
     * [ImageHouse](http://www.imagehouse.ns.ca/) (you can use p-card or personal credit card followed by reimbursement)
 
+## Travel Awards
+* Any eligible travel awards should be applied for to help offset travel costs to the lab. 
+* Travel awards can sometimes be offered via:
+    * the conference itself (take a look while registering)
+    * [Faculty of Graduate Studies Travel Grant](https://www.dal.ca/faculty/gradstudies/finance-your-studies/scholarships-bursaries/travel-grant.html)
+
 ## Travel Expenses
 * Each of the following are typical (and often used) expenses that are reimbursed through the lab:
     * Conference registration and associated fees
