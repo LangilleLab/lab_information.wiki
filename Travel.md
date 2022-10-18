@@ -11,7 +11,8 @@
 * If you are interested in attending a particular conference or workshop, you can bring it to Morgan's attention. Be sure to have a brief rationale of why you think is a good opportunity for training and/or research dissemination. 
 
 ## Abstract Submission & Registration
-* If attending a conference, then it is expected that you would be presenting an "abstract". This abstract needs to be reviewed by all co-authors including Morgan before being submitted by the conference deadline.
+* If attending a conference, then it is expected that you would be presenting an "abstract". Accepted abstracts usually result in a poster presentation (but sometimes will result in a short-talk). 
+* Abstracts need to be reviewed by all co-authors including Morgan before being submitted by the conference deadline.
 * Registration is often at the same time as the abstract submission or soon afterwards. If possible be sure to register early enough to be eligible for any "early-bird" deadlines. 
 * Registration and any abstract fees can be charged to the lab "p-card". 
 
