@@ -28,6 +28,7 @@
 * Each of the following are typical (and often used) expenses that are reimbursed through the lab:
     * Conference registration and associated fees
     * Travel to/from airports (e.g. taxi, bus, or personal car kms)
+    * Car Rental (Ask Morgan for special Dal Enterprise corporate discount code before booking)
     * Accommodations
         * Generally, up to one day before and one day after the scheduled conference/workshop is allowed. 
     * Airfare (economy class only)
