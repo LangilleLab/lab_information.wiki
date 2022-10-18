@@ -34,5 +34,5 @@
     * Food (no alcohol)
         * Meals can be reimbursed via receipts or simply claimed "per diem" (i.e. set amount is provided per meal without receipts)
  
-
 ## Reimbursement
+* All expense reimbursement is done via [Dal's Chrome River](https://app.ca1.chromeriver.com/login/sso/saml?CompanyID=dal.ca)
