@@ -12,7 +12,8 @@
 
 ## Abstract Submission & Registration
 * If attending a conference, then it is expected that you would be presenting an "abstract". This abstract needs to be reviewed by all co-authors including Morgan before being submitted by the conference deadline.
-* Registration is sometimes done at the same time as the abstract submission or soon afterwards. If possible be sure to register early enough to be eligible for any "early-bird" deadlines. 
+* Registration is often at the same time as the abstract submission or soon afterwards. If possible be sure to register early enough to be eligible for any "early-bird" deadlines. 
+* Registration and any abstract fees can be charged to the lab "p-card". 
 
 ## Posters
 
