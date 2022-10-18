@@ -33,7 +33,7 @@
     * Airfare (economy class only)
         * Airfares range tremendously so try to find reasonable flight costs. However, the cheapest flight isn't always necessary (e.g. direct flights over multiple stops should be preferred, and unreliable budget airlines can be avoided). 
     * Food (no alcohol)
-        * Meals can be reimbursed via receipts or simply claimed "per diem" (i.e. set amount is provided per meal without receipts)
+        * Meals can be reimbursed via receipts or simply claimed "per diem" (i.e. set amount is provided per meal without receipts). [Dal Per Diem Rates](https://www.dal.ca/dept/financial-services/For-Staff-and-Faculty/travel/per-diem-rates.html)
  
 ## Reimbursement
 * Most travel expenses require the use of a personal credit card and then the requesting of reimbursement from Dalhousie.
