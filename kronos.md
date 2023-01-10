@@ -36,6 +36,7 @@
     sudo lsi.sh allinfo
 
 * To get drive rebuild progress:
+
     sudo lsi.sh progress
 
 
