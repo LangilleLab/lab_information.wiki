@@ -35,4 +35,13 @@
 
     sudo lsi.sh allinfo
 
+* To get drive rebuild progress:
+    sudo lsi.sh progress
+
+
 * If errors are detected an email will be sent to morgan.g.i.langille@gmail.com. Status is checked every 12 hours through a cron job (sudo crontab -e).
+
+
+* Kronos drive 3 was replaced with a WD Red plus 6Tb 5700 RPM drive on Jan 10th 2023. Failed drive was removed and new drive was put it. We have two additional back-up drives in Morgan's office. We are going to look into setting up a hot spare with one.
+
+
