@@ -1,4 +1,7 @@
-This page describes the configuration edits that were made to the process of adding new users.
+The commands below can be used to create a new user on one or more of the Langille Lab Servers. 
+
+This Google Form must also be filled out at the time of account creation:
+https://forms.gle/ecENxJ9es6AnqZJB7
 
 ## Adding a new user
 
