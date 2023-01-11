@@ -8,4 +8,6 @@ Links to each of these resources are below:
 * [Andoria](andoria)
 * [Compute Canada](https://github.com/LangilleLab/lab_information/wiki/Compute-Canada-servers)
 
-Looking to make an account on one of the Langille Lab Servers? See [Adding a New User](Adding-a-New-User)
+Looking to make an account on one of the Langille Lab Servers? 
+
+See [Adding a New User](Adding-a-New-User)
