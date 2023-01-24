@@ -27,4 +27,11 @@
 * Both pools are "scrubbed" once a month via a cron job
 
 * /bigpool is configured with 12 20TB Exos 20 drives. This pool was created on Jan 24th 2023. It is a raidz2 array.
+
+** To create a new directory for a user:
+
+`sudo mkdir USER`
+`sudo chown -R USER USER`
+`sudo chown -R :USER USER`
+
 * Vulcan current has a single drive slot empty that could be filled.
