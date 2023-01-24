@@ -45,4 +45,4 @@
 
 * Kronos drive 3 was replaced with a WD Red plus 6Tb 5700 RPM drive on Jan 10th 2023. Failed drive was removed and new drive was put it. We have two additional back-up drives in Morgan's office. We are going to look into setting up a hot spare with one.
 
-
+* Kronos has a spare drive in slot 1 that acts as a hot swap. This drive is a WD Red plus 6Tb 5700 RPM drive and was installed on Jan 24th 2023. It will automatically rebuild if a drive fails.
