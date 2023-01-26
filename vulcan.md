@@ -37,3 +37,15 @@
   `sudo chown -R :USER USER`
 
 * Vulcan current has a single drive slot empty that could be filled.
+
+
+### Fixing DNS
+* Vulcan current uses google's DNA server to resolve IP addresses for domain names. These settings can be found in
+   - ``/etc/resolv.conf``
+
+* If this file is changed (either through updating the server to a new OS etc.) please update the file to look like this:
+
+
+![Capture](https://user-images.githubusercontent.com/31660222/214723208-10b8280f-b1c9-49d1-aed2-5ba293fe3a08.JPG)
+
+
