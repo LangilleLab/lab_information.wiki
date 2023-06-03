@@ -4,8 +4,9 @@
 * 40 cores (80 threads) 
 * 1.5TB RAM
 * Storage
-    * 33TB
-    * 1.7TB of SSD @ /scratch (for temporary storage of files for fast read/writing). 
+    * 33TB @ /home
+    * 1.7TB @ /scratch (SSD for temporary storage of files for fast read/writing).
+    * 161TB @ /bigpool (additional storage added Jan 2023).
 * Ubuntu Server 20.04
 
 ### Connecting
