@@ -19,10 +19,12 @@
 ## Posters
 * Scientific posters are important and time-consuming presentations to prepare
 * Drafts of posters require review by Morgan and optionally by other lab members before printing. This will be done via a set presentation time and/or via Slack (#conferences channel). 
-* Posters can be printed at:
-    * Dal's [Cellular & Molecular Digital Imaging Facility](https://medicine.dal.ca/research/cmdi.html) (they will direct bill Morgan)
-    * OR
+* You should allow at least 3 business days for posters to be printed
+* Posters can be printed at any of the following locations:
+    * [Dal Killam Library](https://util.library.dal.ca/PosterPrinting/) (you can use p-card or personal credit card followed by reimbursement)
+    * Dal's Faculty of Medicine [Cellular & Molecular Digital Imaging Facility](https://medicine.dal.ca/research/cmdi.html) (they will direct bill Morgan)
     * [ImageHouse](http://www.imagehouse.ns.ca/) (you can use p-card or personal credit card followed by reimbursement)
+    * 
 
 ## Travel Awards
 * Any eligible travel awards should be applied for to help offset travel costs to the lab. 
