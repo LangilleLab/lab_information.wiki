@@ -18,7 +18,7 @@
 
 ## Posters
 * Scientific posters are important and time-consuming presentations to prepare
-* Drafts of posters require review by Morgan and optionally by other lab members before printing. This will be done via a set presentation time or via Slack. 
+* Drafts of posters require review by Morgan and optionally by other lab members before printing. This will be done via a set presentation time and/or via Slack (#conferences channel). 
 * Posters can be printed at:
     * Dal's [Cellular & Molecular Digital Imaging Facility](https://medicine.dal.ca/research/cmdi.html) (they will direct bill Morgan)
     * OR
