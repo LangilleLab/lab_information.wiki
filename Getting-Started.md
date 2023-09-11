@@ -17,6 +17,6 @@
 * View presentation and browse information about lab [servers](servers).
 * If you have never used Unix before you should walk through this tutorial:
 http://korflab.ucdavis.edu/bootcamp.html
-* We have a Google lab calendar which you can edit once your email is added to the Langille lab google group:
+* Get Morgan to add you to the Langille Lab Google Calendar. You can view and make events once you are added. 
 https://calendar.google.com/calendar?cid=Z2dpamRlcXMxaWVxYmFpZTc1YmhzYjRmZmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
 * Start reviewing content for [Microbiome for Beginners](https://github.com/LangilleLab/microbiome_helper/wiki/Microbiome-for-beginners)
