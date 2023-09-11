@@ -4,10 +4,10 @@
 * Get DalCard and complete application for Tupper after-hours access
 
 ### New to Langille Lab
-* Get lab keys (eventually card reader access) from Emma at Pharmacology office
+* Get lab keys (eventually card reader access) from Sidney at Pharmacology office
 * Request from Morgan access to Slack.
 * Request from Morgan to be added to the DalMUG and ICG email lists.
-* (Pharm grad students only) Schedule and attend “Responsible Conduct of Research”: http://www.ihrtp.ca/calendar.html 
+* (Pharm grad students only) Schedule and attend “Responsible Conduct of Research”.
 * See André about mandatory lab safety training.
 * Add lab printer (Canon MF731CDW):
     * Install drivers: https://www.usa.canon.com/internet/portal/us/home/support/details/printers/color-laser/color-imageclass-mf731cdw
