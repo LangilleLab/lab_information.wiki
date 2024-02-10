@@ -12,7 +12,7 @@
 
 ## Abstract Submission & Registration
 * If attending a conference, then it is expected that you would be presenting an "abstract". Accepted abstracts usually result in a poster presentation (but sometimes will result in a short-talk). 
-* Abstracts need to be reviewed by all co-authors including Morgan before being submitted by the conference deadline.
+* Abstracts need to be reviewed by all co-authors including Morgan before being submitted by the conference deadline. You can also optionally post the abstract to the Slack #conferences channel for feedback from others in the lab. 
 * Registration is often at the same time as the abstract submission or soon afterwards. If possible be sure to register early enough to be eligible for any "early-bird" deadlines. 
 * Registration and any abstract fees can be charged to the lab "p-card". 
 
