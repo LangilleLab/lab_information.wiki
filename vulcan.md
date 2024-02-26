@@ -44,7 +44,7 @@
 
 
 ### Fixing DNS
-* Vulcan current uses google's DNA server to resolve IP addresses for domain names. These settings can be found in
+* Vulcan current uses google's DNS server to resolve IP addresses for domain names. These settings can be found in
    - ``/etc/resolv.conf``
 
 * If this file is changed (either through updating the server to a new OS etc.) please update the file to look like this:
