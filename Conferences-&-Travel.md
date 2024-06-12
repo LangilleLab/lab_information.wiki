@@ -46,9 +46,7 @@
  
 ## Reimbursement
 * Most travel expenses require the use of a personal credit card and then the requesting of reimbursement from Dalhousie.
-* All expense reimbursement is done via [Dal's Chrome River](https://app.ca1.chromeriver.com/login/sso/saml?CompanyID=dal.ca)
-* Usually any expenses incurred before travel (e.g. flight, hotel, etc.) can be reimbursed via a "Advance Request" or "Cash Advance" through Chrome River. 
-* Then after travel any remaining expenses can be submitted and is linked to the original cash advance (if requested). 
-* Proof of purchase is required for pretty much all expenses. Take special note of the following items:
+* All expense reimbursement is done via [Dal's Chrome River](https://app.ca1.chromeriver.com/login/sso/saml?CompanyID=dal.ca) 
+* Proof of purchase is required for most expenses. Take special note of the following items:
     * Boarding passes are required for all flights (this is in addition to the flight receipts)
     * If in different currency you may want to provide your credit card statement which shows the actual amount paid as Dal's exchange rate is not always accurate. 
