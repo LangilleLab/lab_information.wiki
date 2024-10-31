@@ -2,7 +2,7 @@
 ### General
 * kronos.pharmacology.dal.ca
 * 24 cores (48 threads), 256GB RAM, and 15TB
-* Ubuntu Server 16.04
+* Ubuntu Server 20.04
 
 ### Hardware
 * Dell R530 Server 1U (Dell 5630)
