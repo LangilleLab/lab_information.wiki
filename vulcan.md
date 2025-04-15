@@ -31,9 +31,9 @@
 * Both pools are "scrubbed" once a month via a cron job
 
 * /bigpool is configured with 12 20TB Exos 20 drives. This pool was created on Jan 24th 2023. It is a raidz2 array.
-* One of the 12 drives on bigpool failed and was replaced on April 14th, 2025. In addition, another 20TB drive was added to the array as a "hot spare". This can be used as a backup for this pool (or another pool with reduced usage if needed).
+* One of the 12 drives on bigpool failed and was replaced on April 14th, 2025. In addition, another 20TB drive was added to the array as a "hot spare" for both bigpool and home. This can be used as a backup for these pools (although reduced usage on home since those drives are smaller. ).
 
-   -To create a new directory for a user:
+   -To create a new directory for a user on bigpool:
 
   `sudo mkdir USER`
 
@@ -41,7 +41,7 @@
 
   `sudo chown -R :USER USER`
 
-* Vulcan current has a single drive slot empty that could be filled.
+* All drive slots are full now (last spot was used for hot spare). 
 
 
 ### Fixing DNS
