@@ -48,11 +48,12 @@
 * Vulcan sometimes has issues with DNS servers. Currently, Vulcan points to Dalhousie's DNS servers (others are likely blocked). Sometimes the DNS server names are reset and need to be manually changed back. That can be done by editing this file (using sudo):
    - ``/etc/resolv.conf``
 
-* If this file is changed (either through updating the server to a new OS etc.) please update the file to look like this:
+* If this file is changed (either through updating the server to a new OS etc.) please update the file to have the following two lines:
 
+```
     nameserver 129.173.1.100
     nameserver 129.173.5.100
-
+```
 
 
 
