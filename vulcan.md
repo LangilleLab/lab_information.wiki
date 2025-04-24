@@ -50,10 +50,10 @@
 
 * If this file is changed (either through updating the server to a new OS etc.) please update the file to have the following two lines:
 
-```
+````
     nameserver 129.173.1.100
     nameserver 129.173.5.100
-```
+````
 
 
 
