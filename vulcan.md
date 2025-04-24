@@ -50,7 +50,9 @@
 
 * If this file is changed (either through updating the server to a new OS etc.) please update the file to look like this:
 
+    nameserver 129.173.1.100
+    nameserver 129.173.5.100
 
-![Capture](https://user-images.githubusercontent.com/31660222/214723208-10b8280f-b1c9-49d1-aed2-5ba293fe3a08.JPG)
+
 
 
