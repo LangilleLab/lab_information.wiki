@@ -9,11 +9,6 @@
     * 161TB @ /bigpool (additional storage added Jan 2023).
 * Ubuntu Server 20.04
 
-### Connecting
-* ssh'ing directly to vulcan is not allowed. Use one of the two following methods:
-1. VPN Method: Download Dal VPN client, login, and then ssh to vulcan directly
-1. Jump Method: connect through kronos using the ssh "jump" option. This can be done from the command line or through your .ssh/config file. 
-
 ### Hardware
 * SuperMicro SYS-8048B-TR4FT (Sold by Aspen Systems Inc)
 * Installed Aug. 2017 (ITS ticket: 157630)
