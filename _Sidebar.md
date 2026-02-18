@@ -12,6 +12,7 @@
 
 ### Servers Administration
 * [Servers](servers)
+* [Using the shared conda environments on vulcan/kronos](https://github.com/LangilleLab/lab_information/wiki/Using-the-shared-conda-environments-on-vulcan-kronos)
 * [Backups and Extra Storage](Backups-and-Extra-Storage)
 * [Using Dropbox to archive files](Using-Dropbox-to-archive-files)
 * [Requesting IT Support](https://github.com/LangilleLab/lab_information/wiki/Requesting-IT-Support)
