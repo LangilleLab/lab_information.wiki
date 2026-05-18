@@ -1,7 +1,7 @@
 
 ### General
 * vulcan.pharmacology.dal.ca
-* 40 cores (80 threads) 
+* 80 cores (160 threads) 
 * 1.5TB RAM
 * Storage
     * 33TB @ /home
